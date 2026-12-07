@@ -1,0 +1,225 @@
+{
+  "entities": {
+    "UserProfile": {
+      "title": "UserProfile",
+      "description": "Authenticated WebAccess user profile with isolated PII.",
+      "type": "object",
+      "properties": {
+        "uid": {
+          "type": "string",
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "displayName": {
+          "type": "string",
+          "maxLength": 120
+        },
+        "email": {
+          "type": "string",
+          "format": "email",
+          "maxLength": 200
+        },
+        "photoURL": {
+          "type": "string",
+          "maxLength": 1000
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "required": ["uid", "displayName", "email", "createdAt", "updatedAt"]
+    },
+    "AuditRecord": {
+      "title": "AuditRecord",
+      "description": "An accessibility assessment and remediation run stored in the WebAccess database.",
+      "type": "object",
+      "properties": {
+        "ownerId": {
+          "type": "string",
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "targetType": {
+          "type": "string",
+          "enum": ["url", "html"]
+        },
+        "targetLabel": {
+          "type": "string",
+          "maxLength": 500
+        },
+        "sourceHtml": {
+          "type": "string",
+          "maxLength": 120000
+        },
+        "remediatedHtml": {
+          "type": "string",
+          "maxLength": 120000
+        },
+        "wcagLevel": {
+          "type": "string",
+          "enum": ["A", "AA", "AAA"]
+        },
+        "initialScore": {
+          "type": "number"
+        },
+        "currentScore": {
+          "type": "number"
+        },
+        "totalIssues": {
+          "type": "integer"
+        },
+        "resolvedIssues": {
+          "type": "integer"
+        },
+        "status": {
+          "type": "string",
+          "enum": ["assessed", "remediated", "verified"]
+        },
+        "summary": {
+          "type": "string",
+          "maxLength": 2000
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "required": [
+        "ownerId",
+        "targetType",
+        "targetLabel",
+        "sourceHtml",
+        "remediatedHtml",
+        "wcagLevel",
+        "initialScore",
+        "currentScore",
+        "totalIssues",
+        "resolvedIssues",
+        "status",
+        "summary",
+        "createdAt",
+        "updatedAt"
+      ]
+    },
+    "AuditIssue": {
+      "title": "AuditIssue",
+      "description": "Individual WCAG finding and AI remediation patch scoped under an audit.",
+      "type": "object",
+      "properties": {
+        "ownerId": {
+          "type": "string",
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "auditId": {
+          "type": "string",
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "ruleId": {
+          "type": "string",
+          "maxLength": 100
+        },
+        "wcagCriterion": {
+          "type": "string",
+          "maxLength": 100
+        },
+        "wcagLevel": {
+          "type": "string",
+          "enum": ["A", "AA", "AAA"]
+        },
+        "severity": {
+          "type": "string",
+          "enum": ["critical", "serious", "moderate", "minor"]
+        },
+        "source": {
+          "type": "string",
+          "enum": ["deterministic", "ai"]
+        },
+        "title": {
+          "type": "string",
+          "maxLength": 300
+        },
+        "description": {
+          "type": "string",
+          "maxLength": 2000
+        },
+        "selector": {
+          "type": "string",
+          "maxLength": 500
+        },
+        "beforeHtml": {
+          "type": "string",
+          "maxLength": 4000
+        },
+        "afterHtml": {
+          "type": "string",
+          "maxLength": 4000
+        },
+        "remediationNote": {
+          "type": "string",
+          "maxLength": 2000
+        },
+        "status": {
+          "type": "string",
+          "enum": ["open", "applied", "verified", "ignored"]
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "required": [
+        "ownerId",
+        "auditId",
+        "ruleId",
+        "wcagCriterion",
+        "wcagLevel",
+        "severity",
+        "source",
+        "title",
+        "description",
+        "selector",
+        "beforeHtml",
+        "afterHtml",
+        "remediationNote",
+        "status",
+        "createdAt",
+        "updatedAt"
+      ]
+    }
+  },
+  "firestore": {
+    "/users/{userId}": {
+      "schema": {
+        "$ref": "#/entities/UserProfile"
+      },
+      "description": "Authenticated WebAccess user profiles."
+    },
+    "/audits/{auditId}": {
+      "schema": {
+        "$ref": "#/entities/AuditRecord"
+      },
+      "description": "Accessibility audits owned by a specific authenticated user."
+    },
+    "/audits/{auditId}/issues/{issueId}": {
+      "schema": {
+        "$ref": "#/entities/AuditIssue"
+      },
+      "description": "Individual WCAG findings and remediation patches under an audit."
+    }
+  }
+}

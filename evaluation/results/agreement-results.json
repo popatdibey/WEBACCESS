@@ -1,0 +1,147 @@
+{
+  "generatedAt": "2026-12-07T07:31:10.996Z",
+  "sampleSize": 12,
+  "baselineVsExpert": {
+    "n": 12,
+    "percentAgreement": 0.6667,
+    "expectedAgreement": 0.4722,
+    "kappa": 0.3684,
+    "labels": [
+      "AUTO_ACCEPT",
+      "REJECT",
+      "REVIEW"
+    ],
+    "matrix": {
+      "AUTO_ACCEPT": {
+        "AUTO_ACCEPT": 6,
+        "REJECT": 0,
+        "REVIEW": 0
+      },
+      "REJECT": {
+        "AUTO_ACCEPT": 2,
+        "REJECT": 2,
+        "REVIEW": 0
+      },
+      "REVIEW": {
+        "AUTO_ACCEPT": 2,
+        "REJECT": 0,
+        "REVIEW": 0
+      }
+    }
+  },
+  "webAccessVsExpert": {
+    "n": 12,
+    "percentAgreement": 1,
+    "expectedAgreement": 0.3889,
+    "kappa": 1,
+    "labels": [
+      "AUTO_ACCEPT",
+      "REJECT",
+      "REVIEW"
+    ],
+    "matrix": {
+      "AUTO_ACCEPT": {
+        "AUTO_ACCEPT": 6,
+        "REJECT": 0,
+        "REVIEW": 0
+      },
+      "REJECT": {
+        "AUTO_ACCEPT": 0,
+        "REJECT": 4,
+        "REVIEW": 0
+      },
+      "REVIEW": {
+        "AUTO_ACCEPT": 0,
+        "REJECT": 0,
+        "REVIEW": 2
+      }
+    }
+  },
+  "kappaImprovement": 0.6316,
+  "cases": [
+    {
+      "id": "case-01",
+      "rule_id": "color-contrast",
+      "expert": "AUTO_ACCEPT",
+      "baseline": "AUTO_ACCEPT",
+      "webaccess": "AUTO_ACCEPT"
+    },
+    {
+      "id": "case-02",
+      "rule_id": "color-contrast",
+      "expert": "AUTO_ACCEPT",
+      "baseline": "AUTO_ACCEPT",
+      "webaccess": "AUTO_ACCEPT"
+    },
+    {
+      "id": "case-03",
+      "rule_id": "label",
+      "expert": "AUTO_ACCEPT",
+      "baseline": "AUTO_ACCEPT",
+      "webaccess": "AUTO_ACCEPT"
+    },
+    {
+      "id": "case-04",
+      "rule_id": "button-name",
+      "expert": "REJECT",
+      "baseline": "AUTO_ACCEPT",
+      "webaccess": "REJECT"
+    },
+    {
+      "id": "case-05",
+      "rule_id": "html-has-lang",
+      "expert": "AUTO_ACCEPT",
+      "baseline": "AUTO_ACCEPT",
+      "webaccess": "AUTO_ACCEPT"
+    },
+    {
+      "id": "case-06",
+      "rule_id": "document-title",
+      "expert": "AUTO_ACCEPT",
+      "baseline": "AUTO_ACCEPT",
+      "webaccess": "AUTO_ACCEPT"
+    },
+    {
+      "id": "case-07",
+      "rule_id": "image-alt",
+      "expert": "AUTO_ACCEPT",
+      "baseline": "AUTO_ACCEPT",
+      "webaccess": "AUTO_ACCEPT"
+    },
+    {
+      "id": "case-08",
+      "rule_id": "image-alt",
+      "expert": "REVIEW",
+      "baseline": "AUTO_ACCEPT",
+      "webaccess": "REVIEW"
+    },
+    {
+      "id": "case-09",
+      "rule_id": "image-alt",
+      "expert": "REJECT",
+      "baseline": "AUTO_ACCEPT",
+      "webaccess": "REJECT"
+    },
+    {
+      "id": "case-10",
+      "rule_id": "link-name",
+      "expert": "REVIEW",
+      "baseline": "AUTO_ACCEPT",
+      "webaccess": "REVIEW"
+    },
+    {
+      "id": "case-11",
+      "rule_id": "keyboard-trap",
+      "expert": "REJECT",
+      "baseline": "REJECT",
+      "webaccess": "REJECT"
+    },
+    {
+      "id": "case-12",
+      "rule_id": "focus-visible-missing",
+      "expert": "REJECT",
+      "baseline": "REJECT",
+      "webaccess": "REJECT"
+    }
+  ]
+}

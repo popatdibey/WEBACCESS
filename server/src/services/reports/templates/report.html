@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>WebAccess Accessibility Audit Report — {{SCAN_URL}}</title>
+    <style>
+      {{REPORT_CSS}}
+    </style>
+  </head>
+  <body>
+    <header class="report-header">
+      <div class="brand-row">
+        <div>
+          <div class="brand-mark">
+            <span class="brand-dot" aria-hidden="true"></span>
+            <h1 class="brand-name">WebAccess</h1>
+          </div>
+          <p class="report-subtitle">
+            AI-Enhanced Automated Web Accessibility Assessment &amp; Verified Remediation Report (WCAG 2.2 Level A &amp; AA)
+          </p>
+        </div>
+        <div class="score-box">
+          <p class="score-label">Accessibility Score</p>
+          <p class="score-value tabular-nums">{{SCORE}} / 100</p>
+        </div>
+      </div>
+
+      <div class="meta-grid">
+        <div class="meta-item"><strong>Target URL:</strong> {{SCAN_URL}}</div>
+        <div class="meta-item"><strong>Scan ID:</strong> <span class="tabular-nums">{{SCAN_ID}}</span></div>
+        <div class="meta-item"><strong>Scan Status:</strong> {{SCAN_STATUS}}</div>
+        <div class="meta-item"><strong>Generated At:</strong> <span class="tabular-nums">{{GENERATED_AT}}</span></div>
+        <div class="meta-item"><strong>Started:</strong> <span class="tabular-nums">{{STARTED_AT}}</span></div>
+        <div class="meta-item"><strong>Finished:</strong> <span class="tabular-nums">{{FINISHED_AT}}</span></div>
+      </div>
+    </header>
+
+    <section class="kpi-grid" aria-label="Executive summary metrics">
+      <div class="kpi-card">
+        <p class="kpi-label">Pages Crawled</p>
+        <p class="kpi-value tabular-nums">{{PAGES_COUNT}}</p>
+      </div>
+      <div class="kpi-card">
+        <p class="kpi-label">Violations Found</p>
+        <p class="kpi-value tabular-nums">{{VIOLATIONS_COUNT}}</p>
+      </div>
+      <div class="kpi-card">
+        <p class="kpi-label">Verified Fixed</p>
+        <p class="kpi-value accent tabular-nums">{{FIXED_COUNT}}</p>
+      </div>
+      <div class="kpi-card">
+        <p class="kpi-label">Human Review Queue</p>
+        <p class="kpi-value warn tabular-nums">{{REVIEW_COUNT}}</p>
+      </div>
+      <div class="kpi-card">
+        <p class="kpi-label">Failed / Regression</p>
+        <p class="kpi-value danger tabular-nums">{{FAILED_COUNT}}</p>
+      </div>
+    </section>
+
+    <div class="guarantee-banner">
+      <strong>Verification &amp; Non-Destructive Guarantee:</strong>
+      WebAccess never modifies the live website. Every remediation candidate was applied to an isolated Playwright copy of the DOM and re-tested against the full WCAG 2.2 Level A &amp; AA ruleset. Only patches classified as <strong>FIXED</strong> with zero regressions are recommended below.
+    </div>
+
+    <section class="section" aria-labelledby="sec-impact">
+      <h2 id="sec-impact" class="section-title">1. Severity, Verification &amp; User Impact Breakdown</h2>
+      <div class="two-col">
+        <div>
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>Severity</th>
+                <th>Count</th>
+              </tr>
+            </thead>
+            <tbody>
+              {{SEVERITY_ROWS}}
+            </tbody>
+          </table>
+        </div>
+        <div>
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>Verification Result</th>
+                <th>Count</th>
+              </tr>
+            </thead>
+            <tbody>
+              {{VERIFICATION_ROWS}}
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <table class="data-table" style="margin-top: 8px;">
+        <thead>
+          <tr>
+            <th>Affected User Group</th>
+            <th>Impacted Violations</th>
+          </tr>
+        </thead>
+        <tbody>
+          {{IMPACT_ROWS}}
+        </tbody>
+      </table>
+    </section>
+
+    <section class="section" aria-labelledby="sec-pages">
+      <h2 id="sec-pages" class="section-title">2. Audited Pages Inventory</h2>
+      <table class="data-table">
+        <thead>
+          <tr>
+            <th>Page Title</th>
+            <th>Page URL</th>
+            <th>Violations</th>
+            <th>Verified Fixed</th>
+          </tr>
+        </thead>
+        <tbody>
+          {{PAGES_ROWS}}
+        </tbody>
+      </table>
+    </section>
+
+    <section class="section" aria-labelledby="sec-recommended">
+      <h2 id="sec-recommended" class="section-title">3. Recommended Verified Remediations (FIXED Only)</h2>
+      <p class="section-desc">
+        Only fixes verified as <strong>FIXED</strong> (original violation resolved and zero new axe-core regressions introduced) are included in this recommended section.
+      </p>
+      {{RECOMMENDED_FIXES_HTML}}
+    </section>
+
+    <section class="section" aria-labelledby="sec-review">
+      <h2 id="sec-review" class="section-title">4. Items Requiring Human Review, Manual Guidance, or Re-Work</h2>
+      <p class="section-desc">
+        Unverified patches, low-confidence LLM suggestions (&lt; 0.50 confidence), keyboard/focus manual guidance, and rejected <code>NOT_FIXED</code> / <code>REGRESSION</code> attempts are listed separately here and excluded from auto-recommendations.
+      </p>
+      {{REVIEW_AND_MANUAL_HTML}}
+    </section>
+  </body>
+</html>

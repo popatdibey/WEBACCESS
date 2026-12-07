@@ -1,0 +1,27 @@
+<!doctype html>
+<!-- Planted violation 1: html-has-lang (WCAG 3.1.1) -->
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <!-- Planted violation 2: document-title (WCAG 2.4.2) -->
+  </head>
+  <body style="font-family: sans-serif; background: #ffffff; color: #0f172a; padding: 32px;">
+    <main>
+      <h1>Community Park Event Portal</h1>
+      <!-- Planted violation 3: color-contrast (WCAG 1.4.3) -->
+      <p id="event-subtitle" style="color: #9ca3af; background-color: #ffffff;">
+        Annual neighborhood tree planting and trail restoration schedule.
+      </p>
+      <!-- Planted violation 4: image-alt (WCAG 1.1.1) -->
+      <img id="park-banner" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" width="320" height="180" />
+      <form>
+        <!-- Planted violation 5: label (WCAG 3.3.2) -->
+        <input id="volunteer-email" name="volunteer_email" type="email" style="min-height: 44px;" />
+        <!-- Planted violation 6: button-name (WCAG 4.1.2) -->
+        <button id="register-btn" type="submit" style="min-height: 44px; min-width: 44px;"></button>
+      </form>
+      <!-- Planted violation 7: link-name (WCAG 2.4.4) -->
+      <a id="vague-link" href="#schedule" style="color: #0f172a;">Click here</a>
+    </main>
+  </body>
+</html>

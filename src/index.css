@@ -1,0 +1,4 @@
+@import "tailwindcss";
+@import "../client/src/styles/global.css";
+@import "../client/src/styles/components.css";
+@import "../client/src/styles/dashboard.css";

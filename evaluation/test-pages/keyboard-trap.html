@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>WebAccess Test Page — Keyboard &amp; Focus Barriers</title>
+    <style>
+      .no-focus:focus {
+        outline: none;
+        box-shadow: none;
+      }
+    </style>
+  </head>
+  <body style="font-family: sans-serif; background: #ffffff; color: #0f172a; padding: 32px;">
+    <main>
+      <h1>Interactive Modal &amp; Controls</h1>
+      <!-- Planted violation 1: focus-visible-missing (WCAG 2.4.7) -->
+      <button id="nofocus-btn" class="no-focus" style="min-height: 44px;">Open Help</button>
+      <!-- Planted violation 2: keyboard-trap (WCAG 2.1.2) -->
+      <button id="trapped-btn" style="min-height: 44px;">Trapped Dialog Close</button>
+      <!-- Planted violation 3: keyboard-unreachable (WCAG 2.1.1) -->
+      <div id="fake-action" role="button" onclick="void(0)" style="display: inline-block; padding: 12px; border: 1px solid #0f172a;">
+        Save Preferences
+      </div>
+      <button id="after-trap" style="min-height: 44px;">Continue</button>
+    </main>
+    <script>
+      const trapped = document.getElementById('trapped-btn');
+      trapped.addEventListener('keydown', (e) => {
+        if (e.key === 'Tab') {
+          e.preventDefault();
+          trapped.focus();
+        }
+      });
+    </script>
+  </body>
+</html>

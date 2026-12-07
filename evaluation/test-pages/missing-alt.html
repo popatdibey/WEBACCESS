@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>WebAccess Test Page — Missing Alt Text</title>
+  </head>
+  <body style="font-family: sans-serif; color: #0f172a; background: #ffffff; padding: 32px;">
+    <main>
+      <h1>Winter Trail Running Shoes</h1>
+      <p>Lightweight waterproof trail footwear designed for wet alpine paths.</p>
+      <!-- Planted violation 1: image-alt (WCAG 1.1.1) -->
+      <img id="hero-product-img" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" width="320" height="200" />
+      <section>
+        <h2>Customer Hiking Gallery</h2>
+        <!-- Planted violation 2: image-alt (WCAG 1.1.1) -->
+        <img id="gallery-img" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" width="240" height="160" />
+      </section>
+    </main>
+  </body>
+</html>

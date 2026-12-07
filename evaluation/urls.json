@@ -1,0 +1,15 @@
+{
+  "description": "Evaluation target URLs and local planted-violation fixtures for WebAccess ablation study",
+  "plantedFixtures": [
+    "/evaluation/test-pages/missing-alt.html",
+    "/evaluation/test-pages/low-contrast.html",
+    "/evaluation/test-pages/no-labels.html",
+    "/evaluation/test-pages/keyboard-trap.html",
+    "/evaluation/test-pages/mixed-issues.html"
+  ],
+  "urls": [
+    "https://example.org",
+    "https://www.w3.org/WAI/demos/bad/before/home.html",
+    "https://www.w3.org/WAI/demos/bad/after/home.html"
+  ]
+}

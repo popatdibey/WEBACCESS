@@ -1,0 +1,8 @@
+{
+  "name": "WebAccess",
+  "description": "WebAccess — AI-Enhanced Automated Web Accessibility Assessment and Remediation System",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

@@ -1,0 +1,195 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    // Global default-deny safety net
+    match /{document=**} {
+      allow read, write: if false;
+    }
+
+    function isValidId(id) {
+      return id is string && id.size() >= 1 && id.size() <= 128 && id.matches('^[a-zA-Z0-9_\\-]+$');
+    }
+
+    function incoming() {
+      return request.resource.data;
+    }
+
+    function existing() {
+      return resource.data;
+    }
+
+    function isSignedIn() {
+      return request.auth != null;
+    }
+
+    function isVerified() {
+      return isSignedIn() && request.auth.token.email_verified == true;
+    }
+
+    function isOwner(userId) {
+      return isSignedIn() && request.auth.uid == userId;
+    }
+
+    function isValidUserProfile(data, userId) {
+      return data.keys().hasAll(['uid', 'displayName', 'email', 'createdAt', 'updatedAt'])
+        && data.keys().hasOnly(['uid', 'displayName', 'email', 'photoURL', 'createdAt', 'updatedAt'])
+        && data.uid is string && data.uid == userId && isValidId(data.uid)
+        && data.displayName is string && data.displayName.size() >= 1 && data.displayName.size() <= 120
+        && data.email is string && data.email.size() >= 3 && data.email.size() <= 200
+        && (!('photoURL' in data) || (data.photoURL is string && data.photoURL.size() <= 1000))
+        && data.createdAt is timestamp
+        && data.updatedAt is timestamp;
+    }
+
+    function isValidAuditRecord(data) {
+      return data.keys().hasAll([
+          'ownerId', 'targetType', 'targetLabel', 'sourceHtml', 'remediatedHtml',
+          'wcagLevel', 'initialScore', 'currentScore', 'totalIssues', 'resolvedIssues',
+          'status', 'summary', 'createdAt', 'updatedAt'
+        ])
+        && data.keys().hasOnly([
+          'ownerId', 'targetType', 'targetLabel', 'sourceHtml', 'remediatedHtml',
+          'wcagLevel', 'initialScore', 'currentScore', 'totalIssues', 'resolvedIssues',
+          'status', 'summary', 'createdAt', 'updatedAt'
+        ])
+        && data.ownerId is string && data.ownerId == request.auth.uid && isValidId(data.ownerId)
+        && data.targetType in ['url', 'html']
+        && data.targetLabel is string && data.targetLabel.size() >= 1 && data.targetLabel.size() <= 500
+        && data.sourceHtml is string && data.sourceHtml.size() <= 120000
+        && data.remediatedHtml is string && data.remediatedHtml.size() <= 120000
+        && data.wcagLevel in ['A', 'AA', 'AAA']
+        && data.initialScore is number && data.initialScore >= 0 && data.initialScore <= 100
+        && data.currentScore is number && data.currentScore >= 0 && data.currentScore <= 100
+        && data.totalIssues is int && data.totalIssues >= 0 && data.totalIssues <= 5000
+        && data.resolvedIssues is int && data.resolvedIssues >= 0 && data.resolvedIssues <= 5000
+        && data.status in ['assessed', 'remediated', 'verified']
+        && data.summary is string && data.summary.size() <= 2000
+        && data.createdAt is timestamp
+        && data.updatedAt is timestamp;
+    }
+
+    function isValidAuditIssue(data, auditId) {
+      return data.keys().hasAll([
+          'ownerId', 'auditId', 'ruleId', 'wcagCriterion', 'wcagLevel',
+          'severity', 'source', 'title', 'description', 'selector',
+          'beforeHtml', 'afterHtml', 'remediationNote', 'status',
+          'createdAt', 'updatedAt'
+        ])
+        && data.keys().hasOnly([
+          'ownerId', 'auditId', 'ruleId', 'wcagCriterion', 'wcagLevel',
+          'severity', 'source', 'title', 'description', 'selector',
+          'beforeHtml', 'afterHtml', 'remediationNote', 'status',
+          'createdAt', 'updatedAt'
+        ])
+        && data.ownerId is string && data.ownerId == request.auth.uid && isValidId(data.ownerId)
+        && data.auditId is string && data.auditId == auditId && isValidId(data.auditId)
+        && data.ruleId is string && data.ruleId.size() >= 1 && data.ruleId.size() <= 100
+        && data.wcagCriterion is string && data.wcagCriterion.size() >= 1 && data.wcagCriterion.size() <= 100
+        && data.wcagLevel in ['A', 'AA', 'AAA']
+        && data.severity in ['critical', 'serious', 'moderate', 'minor']
+        && data.source in ['deterministic', 'ai']
+        && data.title is string && data.title.size() >= 1 && data.title.size() <= 300
+        && data.description is string && data.description.size() <= 2000
+        && data.selector is string && data.selector.size() <= 500
+        && data.beforeHtml is string && data.beforeHtml.size() <= 4000
+        && data.afterHtml is string && data.afterHtml.size() <= 4000
+        && data.remediationNote is string && data.remediationNote.size() <= 2000
+        && data.status in ['open', 'applied', 'verified', 'ignored']
+        && data.createdAt is timestamp
+        && data.updatedAt is timestamp;
+    }
+
+    // Isolated user profiles (PII protection)
+    match /users/{userId} {
+      allow get: if isValidId(userId) && isOwner(userId);
+      allow list: if false;
+      allow create: if isValidId(userId)
+        && isVerified()
+        && isOwner(userId)
+        && isValidUserProfile(incoming(), userId)
+        && incoming().createdAt == request.time
+        && incoming().updatedAt == request.time;
+      allow update: if isValidId(userId)
+        && isVerified()
+        && isOwner(userId)
+        && isValidUserProfile(incoming(), userId)
+        && incoming().uid == existing().uid
+        && incoming().createdAt == existing().createdAt
+        && incoming().updatedAt == request.time
+        && incoming().diff(existing()).affectedKeys().hasOnly(['displayName', 'email', 'photoURL', 'updatedAt']);
+      allow delete: if false;
+    }
+
+    // WebAccess Audit records
+    match /audits/{auditId} {
+      allow get: if isValidId(auditId) && isSignedIn() && existing().ownerId == request.auth.uid;
+      allow list: if isSignedIn() && resource.data.ownerId == request.auth.uid;
+      allow create: if isValidId(auditId)
+        && isVerified()
+        && isValidAuditRecord(incoming())
+        && incoming().createdAt == request.time
+        && incoming().updatedAt == request.time;
+      allow update: if isValidId(auditId)
+        && isVerified()
+        && existing().ownerId == request.auth.uid
+        && existing().status != 'verified'
+        && isValidAuditRecord(incoming())
+        && incoming().ownerId == existing().ownerId
+        && incoming().createdAt == existing().createdAt
+        && incoming().updatedAt == request.time
+        && (
+          (incoming().status in ['remediated', 'verified']
+            && incoming().diff(existing()).affectedKeys().hasOnly([
+              'remediatedHtml', 'currentScore', 'resolvedIssues', 'status', 'summary', 'updatedAt'
+            ]))
+          ||
+          (incoming().diff(existing()).affectedKeys().hasOnly(['targetLabel', 'updatedAt']))
+        );
+      allow delete: if isValidId(auditId) && isVerified() && existing().ownerId == request.auth.uid;
+
+      // Subcollection: Audit issues gated by parent audit ownership
+      match /issues/{issueId} {
+        allow get: if isValidId(auditId)
+          && isValidId(issueId)
+          && isSignedIn()
+          && exists(/databases/$(database)/documents/audits/$(auditId))
+          && get(/databases/$(database)/documents/audits/$(auditId)).data.ownerId == request.auth.uid;
+        allow list: if isValidId(auditId)
+          && isSignedIn()
+          && resource.data.ownerId == request.auth.uid
+          && exists(/databases/$(database)/documents/audits/$(auditId))
+          && get(/databases/$(database)/documents/audits/$(auditId)).data.ownerId == request.auth.uid;
+        allow create: if isValidId(auditId)
+          && isValidId(issueId)
+          && isVerified()
+          && isValidAuditIssue(incoming(), auditId)
+          && incoming().createdAt == request.time
+          && incoming().updatedAt == request.time
+          && exists(/databases/$(database)/documents/audits/$(auditId))
+          && get(/databases/$(database)/documents/audits/$(auditId)).data.ownerId == request.auth.uid;
+        allow update: if isValidId(auditId)
+          && isValidId(issueId)
+          && isVerified()
+          && existing().ownerId == request.auth.uid
+          && existing().status != 'verified'
+          && isValidAuditIssue(incoming(), auditId)
+          && incoming().ownerId == existing().ownerId
+          && incoming().auditId == existing().auditId
+          && incoming().createdAt == existing().createdAt
+          && incoming().updatedAt == request.time
+          && exists(/databases/$(database)/documents/audits/$(auditId))
+          && get(/databases/$(database)/documents/audits/$(auditId)).data.ownerId == request.auth.uid
+          && incoming().diff(existing()).affectedKeys().hasOnly([
+            'afterHtml', 'remediationNote', 'status', 'updatedAt'
+          ]);
+        allow delete: if isValidId(auditId)
+          && isValidId(issueId)
+          && isVerified()
+          && existing().ownerId == request.auth.uid
+          && exists(/databases/$(database)/documents/audits/$(auditId))
+          && get(/databases/$(database)/documents/audits/$(auditId)).data.ownerId == request.auth.uid;
+      }
+    }
+  }
+}

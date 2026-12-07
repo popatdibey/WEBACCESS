@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>WebAccess Test Page — Low Contrast</title>
+  </head>
+  <body style="font-family: sans-serif; background-color: #ffffff; color: #0f172a; padding: 32px;">
+    <main>
+      <h1>Quarterly Accessibility Report</h1>
+      <!-- Planted violation 1: color-contrast (WCAG 1.4.3) -> ~2.94:1 -->
+      <p id="muted-summary" style="color: #8b949e; background-color: #ffffff;">
+        Review key findings across customer onboarding and checkout workflows.
+      </p>
+      <!-- Planted violation 2: color-contrast (WCAG 1.4.3) -> ~2.32:1 -->
+      <a id="low-contrast-link" href="#details" style="color: #9ca3af; background-color: #ffffff;">
+        Download detailed metrics
+      </a>
+    </main>
+  </body>
+</html>

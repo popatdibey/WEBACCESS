@@ -1,0 +1,20 @@
+{
+  "name": "webaccess-server",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node --watch src/server.js",
+    "start": "node src/server.js",
+    "test": "node --experimental-vm-modules ../node_modules/jest/bin/jest.js"
+  },
+  "dependencies": {
+    "@google/genai": "^1.0.0",
+    "axe-core": "^4.10.2",
+    "cheerio": "^1.0.0",
+    "dotenv": "^17.2.3",
+    "express": "^4.21.2",
+    "pg": "^8.13.3",
+    "playwright": "^1.50.1"
+  }
+}

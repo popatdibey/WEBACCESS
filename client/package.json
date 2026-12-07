@@ -1,0 +1,31 @@
+{
+  "name": "webaccess-client",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --port 5173",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@react-three/drei": "^10.0.0",
+    "@react-three/fiber": "^9.1.0",
+    "@react-three/postprocessing": "^3.0.4",
+    "axios": "^1.7.9",
+    "firebase": "^11.3.0",
+    "gsap": "^3.12.7",
+    "lucide-react": "^0.546.0",
+    "motion": "^12.23.24",
+    "postprocessing": "^6.36.6",
+    "react": "^19.0.1",
+    "react-dom": "^19.0.1",
+    "react-router-dom": "^7.2.0",
+    "recharts": "^2.15.1",
+    "three": "^0.173.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^6.1.1",
+    "vite": "^8.3.0"
+  }
+}

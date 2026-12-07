@@ -1,0 +1,938 @@
+{
+  "generatedAt": "2026-12-07T07:31:10.844Z",
+  "mode": "deterministic_benchmark",
+  "fixturesCount": 5,
+  "armMetrics": {
+    "baseline_unverified": {
+      "totalEvaluated": 18,
+      "recommendedCount": 13,
+      "fixedCount": 8,
+      "notFixedCount": 3,
+      "regressionCount": 2,
+      "manualCount": 5,
+      "truePositives": 8,
+      "falsePositives": 5,
+      "falseRecommendationRate": 0.3846,
+      "fixedRate": 0.4444,
+      "regressionRate": 0.1111,
+      "precision": 0.6154,
+      "recall": 1,
+      "f1": 0.7619,
+      "falseNegatives": 0,
+      "sampleSize": 18,
+      "brierScore": 0.3489,
+      "ece": 0.3044,
+      "autoRecommendCount": 13,
+      "autoRecommendAccuracy": 0.3846,
+      "falseAutoRecommendRate": 0.6154,
+      "humanReviewCount": 0,
+      "humanReviewRate": 0,
+      "buckets": [
+        {
+          "range": "0.00-0.20",
+          "count": 0,
+          "avgConfidence": 0,
+          "empiricalAccuracy": 0
+        },
+        {
+          "range": "0.20-0.40",
+          "count": 0,
+          "avgConfidence": 0,
+          "empiricalAccuracy": 0
+        },
+        {
+          "range": "0.40-0.60",
+          "count": 0,
+          "avgConfidence": 0,
+          "empiricalAccuracy": 0
+        },
+        {
+          "range": "0.60-0.80",
+          "count": 18,
+          "avgConfidence": 0.7489,
+          "empiricalAccuracy": 0.4444
+        },
+        {
+          "range": "0.80-1.00",
+          "count": 0,
+          "avgConfidence": 0,
+          "empiricalAccuracy": 0
+        }
+      ]
+    },
+    "webaccess_verified_only": {
+      "totalEvaluated": 18,
+      "recommendedCount": 10,
+      "fixedCount": 10,
+      "notFixedCount": 0,
+      "regressionCount": 0,
+      "manualCount": 8,
+      "truePositives": 10,
+      "falsePositives": 0,
+      "falseRecommendationRate": 0,
+      "fixedRate": 0.5556,
+      "regressionRate": 0,
+      "precision": 1,
+      "recall": 1,
+      "f1": 1,
+      "falseNegatives": 0,
+      "sampleSize": 18,
+      "brierScore": 0.0669,
+      "ece": 0.2389,
+      "autoRecommendCount": 10,
+      "autoRecommendAccuracy": 1,
+      "falseAutoRecommendRate": 0,
+      "humanReviewCount": 8,
+      "humanReviewRate": 0.4444,
+      "buckets": [
+        {
+          "range": "0.00-0.20",
+          "count": 0,
+          "avgConfidence": 0,
+          "empiricalAccuracy": 0
+        },
+        {
+          "range": "0.20-0.40",
+          "count": 8,
+          "avgConfidence": 0.35,
+          "empiricalAccuracy": 0
+        },
+        {
+          "range": "0.40-0.60",
+          "count": 0,
+          "avgConfidence": 0,
+          "empiricalAccuracy": 0
+        },
+        {
+          "range": "0.60-0.80",
+          "count": 0,
+          "avgConfidence": 0,
+          "empiricalAccuracy": 0
+        },
+        {
+          "range": "0.80-1.00",
+          "count": 10,
+          "avgConfidence": 0.85,
+          "empiricalAccuracy": 1
+        }
+      ]
+    },
+    "webaccess_full": {
+      "totalEvaluated": 18,
+      "recommendedCount": 10,
+      "fixedCount": 10,
+      "notFixedCount": 0,
+      "regressionCount": 0,
+      "manualCount": 8,
+      "truePositives": 10,
+      "falsePositives": 0,
+      "falseRecommendationRate": 0,
+      "fixedRate": 0.5556,
+      "regressionRate": 0,
+      "precision": 1,
+      "recall": 1,
+      "f1": 1,
+      "falseNegatives": 0,
+      "sampleSize": 18,
+      "brierScore": 0.0472,
+      "ece": 0.1778,
+      "autoRecommendCount": 10,
+      "autoRecommendAccuracy": 1,
+      "falseAutoRecommendRate": 0,
+      "humanReviewCount": 8,
+      "humanReviewRate": 0.4444,
+      "buckets": [
+        {
+          "range": "0.00-0.20",
+          "count": 0,
+          "avgConfidence": 0,
+          "empiricalAccuracy": 0
+        },
+        {
+          "range": "0.20-0.40",
+          "count": 8,
+          "avgConfidence": 0.3125,
+          "empiricalAccuracy": 0
+        },
+        {
+          "range": "0.40-0.60",
+          "count": 0,
+          "avgConfidence": 0,
+          "empiricalAccuracy": 0
+        },
+        {
+          "range": "0.60-0.80",
+          "count": 0,
+          "avgConfidence": 0,
+          "empiricalAccuracy": 0
+        },
+        {
+          "range": "0.80-1.00",
+          "count": 10,
+          "avgConfidence": 0.93,
+          "empiricalAccuracy": 1
+        }
+      ]
+    }
+  },
+  "perFixtureResults": [
+    {
+      "fixture": "/evaluation/test-pages/missing-alt.html",
+      "violationsDetected": 2,
+      "items": [
+        {
+          "rule_id": "image-alt",
+          "selector": "#hero-product-img",
+          "baseline": "FIXED",
+          "webaccess": "MANUAL",
+          "confidence": 0.25,
+          "status": "needs_review"
+        },
+        {
+          "rule_id": "image-alt",
+          "selector": "#gallery-img",
+          "baseline": "FIXED",
+          "webaccess": "MANUAL",
+          "confidence": 0.25,
+          "status": "needs_review"
+        }
+      ]
+    },
+    {
+      "fixture": "/evaluation/test-pages/low-contrast.html",
+      "violationsDetected": 2,
+      "items": [
+        {
+          "rule_id": "color-contrast",
+          "selector": "#muted-summary",
+          "baseline": "NOT_FIXED",
+          "webaccess": "FIXED",
+          "confidence": 0.93,
+          "status": "auto_recommended"
+        },
+        {
+          "rule_id": "color-contrast",
+          "selector": "#low-contrast-link",
+          "baseline": "NOT_FIXED",
+          "webaccess": "FIXED",
+          "confidence": 0.93,
+          "status": "auto_recommended"
+        }
+      ]
+    },
+    {
+      "fixture": "/evaluation/test-pages/no-labels.html",
+      "violationsDetected": 3,
+      "items": [
+        {
+          "rule_id": "button-name",
+          "selector": "#pay-submit-btn",
+          "baseline": "REGRESSION",
+          "webaccess": "FIXED",
+          "confidence": 0.93,
+          "status": "auto_recommended"
+        },
+        {
+          "rule_id": "label",
+          "selector": "#card-number",
+          "baseline": "FIXED",
+          "webaccess": "FIXED",
+          "confidence": 0.93,
+          "status": "auto_recommended"
+        },
+        {
+          "rule_id": "label",
+          "selector": "#billing-zip",
+          "baseline": "FIXED",
+          "webaccess": "FIXED",
+          "confidence": 0.93,
+          "status": "auto_recommended"
+        }
+      ]
+    },
+    {
+      "fixture": "/evaluation/test-pages/keyboard-trap.html",
+      "violationsDetected": 4,
+      "items": [
+        {
+          "rule_id": "keyboard-trap",
+          "selector": "#trapped-btn",
+          "baseline": "MANUAL",
+          "webaccess": "MANUAL",
+          "confidence": 0.35,
+          "status": "needs_review"
+        },
+        {
+          "rule_id": "keyboard-unreachable",
+          "selector": "#fake-action",
+          "baseline": "MANUAL",
+          "webaccess": "MANUAL",
+          "confidence": 0.35,
+          "status": "needs_review"
+        },
+        {
+          "rule_id": "keyboard-unreachable",
+          "selector": "#after-trap",
+          "baseline": "MANUAL",
+          "webaccess": "MANUAL",
+          "confidence": 0.35,
+          "status": "needs_review"
+        },
+        {
+          "rule_id": "focus-visible-missing",
+          "selector": "#nofocus-btn",
+          "baseline": "MANUAL",
+          "webaccess": "MANUAL",
+          "confidence": 0.35,
+          "status": "needs_review"
+        }
+      ]
+    },
+    {
+      "fixture": "/evaluation/test-pages/mixed-issues.html",
+      "violationsDetected": 7,
+      "items": [
+        {
+          "rule_id": "button-name",
+          "selector": "#register-btn",
+          "baseline": "REGRESSION",
+          "webaccess": "FIXED",
+          "confidence": 0.93,
+          "status": "auto_recommended"
+        },
+        {
+          "rule_id": "color-contrast",
+          "selector": "#event-subtitle",
+          "baseline": "NOT_FIXED",
+          "webaccess": "FIXED",
+          "confidence": 0.93,
+          "status": "auto_recommended"
+        },
+        {
+          "rule_id": "document-title",
+          "selector": "html",
+          "baseline": "FIXED",
+          "webaccess": "FIXED",
+          "confidence": 0.93,
+          "status": "auto_recommended"
+        },
+        {
+          "rule_id": "html-has-lang",
+          "selector": "html",
+          "baseline": "FIXED",
+          "webaccess": "FIXED",
+          "confidence": 0.93,
+          "status": "auto_recommended"
+        },
+        {
+          "rule_id": "image-alt",
+          "selector": "#park-banner",
+          "baseline": "FIXED",
+          "webaccess": "MANUAL",
+          "confidence": 0.25,
+          "status": "needs_review"
+        },
+        {
+          "rule_id": "label",
+          "selector": "#volunteer-email",
+          "baseline": "FIXED",
+          "webaccess": "FIXED",
+          "confidence": 0.93,
+          "status": "auto_recommended"
+        },
+        {
+          "rule_id": "target-size",
+          "selector": "#vague-link",
+          "baseline": "MANUAL",
+          "webaccess": "MANUAL",
+          "confidence": 0.35,
+          "status": "needs_review"
+        }
+      ]
+    }
+  ],
+  "records": {
+    "baseline_unverified": [
+      {
+        "fixture": "/evaluation/test-pages/missing-alt.html",
+        "rule_id": "image-alt",
+        "selector": "#hero-product-img",
+        "arm": "baseline_unverified",
+        "fix_type": "llm",
+        "recommended": true,
+        "verification_result": "FIXED",
+        "confidence": 0.72
+      },
+      {
+        "fixture": "/evaluation/test-pages/missing-alt.html",
+        "rule_id": "image-alt",
+        "selector": "#gallery-img",
+        "arm": "baseline_unverified",
+        "fix_type": "llm",
+        "recommended": true,
+        "verification_result": "FIXED",
+        "confidence": 0.72
+      },
+      {
+        "fixture": "/evaluation/test-pages/low-contrast.html",
+        "rule_id": "color-contrast",
+        "selector": "#muted-summary",
+        "arm": "baseline_unverified",
+        "fix_type": "llm",
+        "recommended": true,
+        "verification_result": "NOT_FIXED",
+        "confidence": 0.78
+      },
+      {
+        "fixture": "/evaluation/test-pages/low-contrast.html",
+        "rule_id": "color-contrast",
+        "selector": "#low-contrast-link",
+        "arm": "baseline_unverified",
+        "fix_type": "llm",
+        "recommended": true,
+        "verification_result": "NOT_FIXED",
+        "confidence": 0.78
+      },
+      {
+        "fixture": "/evaluation/test-pages/no-labels.html",
+        "rule_id": "button-name",
+        "selector": "#pay-submit-btn",
+        "arm": "baseline_unverified",
+        "fix_type": "llm",
+        "recommended": true,
+        "verification_result": "REGRESSION",
+        "confidence": 0.74
+      },
+      {
+        "fixture": "/evaluation/test-pages/no-labels.html",
+        "rule_id": "label",
+        "selector": "#card-number",
+        "arm": "baseline_unverified",
+        "fix_type": "rule",
+        "recommended": true,
+        "verification_result": "FIXED",
+        "confidence": 0.75
+      },
+      {
+        "fixture": "/evaluation/test-pages/no-labels.html",
+        "rule_id": "label",
+        "selector": "#billing-zip",
+        "arm": "baseline_unverified",
+        "fix_type": "rule",
+        "recommended": true,
+        "verification_result": "FIXED",
+        "confidence": 0.75
+      },
+      {
+        "fixture": "/evaluation/test-pages/keyboard-trap.html",
+        "rule_id": "keyboard-trap",
+        "selector": "#trapped-btn",
+        "arm": "baseline_unverified",
+        "fix_type": "manual",
+        "recommended": false,
+        "verification_result": "MANUAL",
+        "confidence": 0.75
+      },
+      {
+        "fixture": "/evaluation/test-pages/keyboard-trap.html",
+        "rule_id": "keyboard-unreachable",
+        "selector": "#fake-action",
+        "arm": "baseline_unverified",
+        "fix_type": "manual",
+        "recommended": false,
+        "verification_result": "MANUAL",
+        "confidence": 0.75
+      },
+      {
+        "fixture": "/evaluation/test-pages/keyboard-trap.html",
+        "rule_id": "keyboard-unreachable",
+        "selector": "#after-trap",
+        "arm": "baseline_unverified",
+        "fix_type": "manual",
+        "recommended": false,
+        "verification_result": "MANUAL",
+        "confidence": 0.75
+      },
+      {
+        "fixture": "/evaluation/test-pages/keyboard-trap.html",
+        "rule_id": "focus-visible-missing",
+        "selector": "#nofocus-btn",
+        "arm": "baseline_unverified",
+        "fix_type": "manual",
+        "recommended": false,
+        "verification_result": "MANUAL",
+        "confidence": 0.75
+      },
+      {
+        "fixture": "/evaluation/test-pages/mixed-issues.html",
+        "rule_id": "button-name",
+        "selector": "#register-btn",
+        "arm": "baseline_unverified",
+        "fix_type": "llm",
+        "recommended": true,
+        "verification_result": "REGRESSION",
+        "confidence": 0.74
+      },
+      {
+        "fixture": "/evaluation/test-pages/mixed-issues.html",
+        "rule_id": "color-contrast",
+        "selector": "#event-subtitle",
+        "arm": "baseline_unverified",
+        "fix_type": "llm",
+        "recommended": true,
+        "verification_result": "NOT_FIXED",
+        "confidence": 0.78
+      },
+      {
+        "fixture": "/evaluation/test-pages/mixed-issues.html",
+        "rule_id": "document-title",
+        "selector": "html",
+        "arm": "baseline_unverified",
+        "fix_type": "rule",
+        "recommended": true,
+        "verification_result": "FIXED",
+        "confidence": 0.75
+      },
+      {
+        "fixture": "/evaluation/test-pages/mixed-issues.html",
+        "rule_id": "html-has-lang",
+        "selector": "html",
+        "arm": "baseline_unverified",
+        "fix_type": "rule",
+        "recommended": true,
+        "verification_result": "FIXED",
+        "confidence": 0.75
+      },
+      {
+        "fixture": "/evaluation/test-pages/mixed-issues.html",
+        "rule_id": "image-alt",
+        "selector": "#park-banner",
+        "arm": "baseline_unverified",
+        "fix_type": "llm",
+        "recommended": true,
+        "verification_result": "FIXED",
+        "confidence": 0.72
+      },
+      {
+        "fixture": "/evaluation/test-pages/mixed-issues.html",
+        "rule_id": "label",
+        "selector": "#volunteer-email",
+        "arm": "baseline_unverified",
+        "fix_type": "rule",
+        "recommended": true,
+        "verification_result": "FIXED",
+        "confidence": 0.75
+      },
+      {
+        "fixture": "/evaluation/test-pages/mixed-issues.html",
+        "rule_id": "target-size",
+        "selector": "#vague-link",
+        "arm": "baseline_unverified",
+        "fix_type": "manual",
+        "recommended": false,
+        "verification_result": "MANUAL",
+        "confidence": 0.75
+      }
+    ],
+    "webaccess_verified_only": [
+      {
+        "fixture": "/evaluation/test-pages/missing-alt.html",
+        "rule_id": "image-alt",
+        "selector": "#hero-product-img",
+        "arm": "webaccess_verified_only",
+        "fix_type": "llm",
+        "recommended": false,
+        "verification_result": "MANUAL",
+        "confidence": 0.35
+      },
+      {
+        "fixture": "/evaluation/test-pages/missing-alt.html",
+        "rule_id": "image-alt",
+        "selector": "#gallery-img",
+        "arm": "webaccess_verified_only",
+        "fix_type": "llm",
+        "recommended": false,
+        "verification_result": "MANUAL",
+        "confidence": 0.35
+      },
+      {
+        "fixture": "/evaluation/test-pages/low-contrast.html",
+        "rule_id": "color-contrast",
+        "selector": "#muted-summary",
+        "arm": "webaccess_verified_only",
+        "fix_type": "rule",
+        "recommended": true,
+        "verification_result": "FIXED",
+        "confidence": 0.85
+      },
+      {
+        "fixture": "/evaluation/test-pages/low-contrast.html",
+        "rule_id": "color-contrast",
+        "selector": "#low-contrast-link",
+        "arm": "webaccess_verified_only",
+        "fix_type": "rule",
+        "recommended": true,
+        "verification_result": "FIXED",
+        "confidence": 0.85
+      },
+      {
+        "fixture": "/evaluation/test-pages/no-labels.html",
+        "rule_id": "button-name",
+        "selector": "#pay-submit-btn",
+        "arm": "webaccess_verified_only",
+        "fix_type": "rule",
+        "recommended": true,
+        "verification_result": "FIXED",
+        "confidence": 0.85
+      },
+      {
+        "fixture": "/evaluation/test-pages/no-labels.html",
+        "rule_id": "label",
+        "selector": "#card-number",
+        "arm": "webaccess_verified_only",
+        "fix_type": "rule",
+        "recommended": true,
+        "verification_result": "FIXED",
+        "confidence": 0.85
+      },
+      {
+        "fixture": "/evaluation/test-pages/no-labels.html",
+        "rule_id": "label",
+        "selector": "#billing-zip",
+        "arm": "webaccess_verified_only",
+        "fix_type": "rule",
+        "recommended": true,
+        "verification_result": "FIXED",
+        "confidence": 0.85
+      },
+      {
+        "fixture": "/evaluation/test-pages/keyboard-trap.html",
+        "rule_id": "keyboard-trap",
+        "selector": "#trapped-btn",
+        "arm": "webaccess_verified_only",
+        "fix_type": "manual",
+        "recommended": false,
+        "verification_result": "MANUAL",
+        "confidence": 0.35
+      },
+      {
+        "fixture": "/evaluation/test-pages/keyboard-trap.html",
+        "rule_id": "keyboard-unreachable",
+        "selector": "#fake-action",
+        "arm": "webaccess_verified_only",
+        "fix_type": "manual",
+        "recommended": false,
+        "verification_result": "MANUAL",
+        "confidence": 0.35
+      },
+      {
+        "fixture": "/evaluation/test-pages/keyboard-trap.html",
+        "rule_id": "keyboard-unreachable",
+        "selector": "#after-trap",
+        "arm": "webaccess_verified_only",
+        "fix_type": "manual",
+        "recommended": false,
+        "verification_result": "MANUAL",
+        "confidence": 0.35
+      },
+      {
+        "fixture": "/evaluation/test-pages/keyboard-trap.html",
+        "rule_id": "focus-visible-missing",
+        "selector": "#nofocus-btn",
+        "arm": "webaccess_verified_only",
+        "fix_type": "manual",
+        "recommended": false,
+        "verification_result": "MANUAL",
+        "confidence": 0.35
+      },
+      {
+        "fixture": "/evaluation/test-pages/mixed-issues.html",
+        "rule_id": "button-name",
+        "selector": "#register-btn",
+        "arm": "webaccess_verified_only",
+        "fix_type": "rule",
+        "recommended": true,
+        "verification_result": "FIXED",
+        "confidence": 0.85
+      },
+      {
+        "fixture": "/evaluation/test-pages/mixed-issues.html",
+        "rule_id": "color-contrast",
+        "selector": "#event-subtitle",
+        "arm": "webaccess_verified_only",
+        "fix_type": "rule",
+        "recommended": true,
+        "verification_result": "FIXED",
+        "confidence": 0.85
+      },
+      {
+        "fixture": "/evaluation/test-pages/mixed-issues.html",
+        "rule_id": "document-title",
+        "selector": "html",
+        "arm": "webaccess_verified_only",
+        "fix_type": "rule",
+        "recommended": true,
+        "verification_result": "FIXED",
+        "confidence": 0.85
+      },
+      {
+        "fixture": "/evaluation/test-pages/mixed-issues.html",
+        "rule_id": "html-has-lang",
+        "selector": "html",
+        "arm": "webaccess_verified_only",
+        "fix_type": "rule",
+        "recommended": true,
+        "verification_result": "FIXED",
+        "confidence": 0.85
+      },
+      {
+        "fixture": "/evaluation/test-pages/mixed-issues.html",
+        "rule_id": "image-alt",
+        "selector": "#park-banner",
+        "arm": "webaccess_verified_only",
+        "fix_type": "llm",
+        "recommended": false,
+        "verification_result": "MANUAL",
+        "confidence": 0.35
+      },
+      {
+        "fixture": "/evaluation/test-pages/mixed-issues.html",
+        "rule_id": "label",
+        "selector": "#volunteer-email",
+        "arm": "webaccess_verified_only",
+        "fix_type": "rule",
+        "recommended": true,
+        "verification_result": "FIXED",
+        "confidence": 0.85
+      },
+      {
+        "fixture": "/evaluation/test-pages/mixed-issues.html",
+        "rule_id": "target-size",
+        "selector": "#vague-link",
+        "arm": "webaccess_verified_only",
+        "fix_type": "manual",
+        "recommended": false,
+        "verification_result": "MANUAL",
+        "confidence": 0.35
+      }
+    ],
+    "webaccess_full": [
+      {
+        "fixture": "/evaluation/test-pages/missing-alt.html",
+        "rule_id": "image-alt",
+        "selector": "#hero-product-img",
+        "arm": "webaccess_full",
+        "fix_type": "llm",
+        "recommended": false,
+        "verification_result": "MANUAL",
+        "confidence": 0.25,
+        "status": "needs_review",
+        "impact_level": "HIGH"
+      },
+      {
+        "fixture": "/evaluation/test-pages/missing-alt.html",
+        "rule_id": "image-alt",
+        "selector": "#gallery-img",
+        "arm": "webaccess_full",
+        "fix_type": "llm",
+        "recommended": false,
+        "verification_result": "MANUAL",
+        "confidence": 0.25,
+        "status": "needs_review",
+        "impact_level": "HIGH"
+      },
+      {
+        "fixture": "/evaluation/test-pages/low-contrast.html",
+        "rule_id": "color-contrast",
+        "selector": "#muted-summary",
+        "arm": "webaccess_full",
+        "fix_type": "rule",
+        "recommended": true,
+        "verification_result": "FIXED",
+        "confidence": 0.93,
+        "status": "auto_recommended",
+        "impact_level": "HIGH"
+      },
+      {
+        "fixture": "/evaluation/test-pages/low-contrast.html",
+        "rule_id": "color-contrast",
+        "selector": "#low-contrast-link",
+        "arm": "webaccess_full",
+        "fix_type": "rule",
+        "recommended": true,
+        "verification_result": "FIXED",
+        "confidence": 0.93,
+        "status": "auto_recommended",
+        "impact_level": "HIGH"
+      },
+      {
+        "fixture": "/evaluation/test-pages/no-labels.html",
+        "rule_id": "button-name",
+        "selector": "#pay-submit-btn",
+        "arm": "webaccess_full",
+        "fix_type": "rule",
+        "recommended": true,
+        "verification_result": "FIXED",
+        "confidence": 0.93,
+        "status": "auto_recommended",
+        "impact_level": "CRITICAL"
+      },
+      {
+        "fixture": "/evaluation/test-pages/no-labels.html",
+        "rule_id": "label",
+        "selector": "#card-number",
+        "arm": "webaccess_full",
+        "fix_type": "rule",
+        "recommended": true,
+        "verification_result": "FIXED",
+        "confidence": 0.93,
+        "status": "auto_recommended",
+        "impact_level": "CRITICAL"
+      },
+      {
+        "fixture": "/evaluation/test-pages/no-labels.html",
+        "rule_id": "label",
+        "selector": "#billing-zip",
+        "arm": "webaccess_full",
+        "fix_type": "rule",
+        "recommended": true,
+        "verification_result": "FIXED",
+        "confidence": 0.93,
+        "status": "auto_recommended",
+        "impact_level": "CRITICAL"
+      },
+      {
+        "fixture": "/evaluation/test-pages/keyboard-trap.html",
+        "rule_id": "keyboard-trap",
+        "selector": "#trapped-btn",
+        "arm": "webaccess_full",
+        "fix_type": "manual",
+        "recommended": false,
+        "verification_result": "MANUAL",
+        "confidence": 0.35,
+        "status": "needs_review",
+        "impact_level": "CRITICAL"
+      },
+      {
+        "fixture": "/evaluation/test-pages/keyboard-trap.html",
+        "rule_id": "keyboard-unreachable",
+        "selector": "#fake-action",
+        "arm": "webaccess_full",
+        "fix_type": "manual",
+        "recommended": false,
+        "verification_result": "MANUAL",
+        "confidence": 0.35,
+        "status": "needs_review",
+        "impact_level": "HIGH"
+      },
+      {
+        "fixture": "/evaluation/test-pages/keyboard-trap.html",
+        "rule_id": "keyboard-unreachable",
+        "selector": "#after-trap",
+        "arm": "webaccess_full",
+        "fix_type": "manual",
+        "recommended": false,
+        "verification_result": "MANUAL",
+        "confidence": 0.35,
+        "status": "needs_review",
+        "impact_level": "HIGH"
+      },
+      {
+        "fixture": "/evaluation/test-pages/keyboard-trap.html",
+        "rule_id": "focus-visible-missing",
+        "selector": "#nofocus-btn",
+        "arm": "webaccess_full",
+        "fix_type": "manual",
+        "recommended": false,
+        "verification_result": "MANUAL",
+        "confidence": 0.35,
+        "status": "needs_review",
+        "impact_level": "HIGH"
+      },
+      {
+        "fixture": "/evaluation/test-pages/mixed-issues.html",
+        "rule_id": "button-name",
+        "selector": "#register-btn",
+        "arm": "webaccess_full",
+        "fix_type": "rule",
+        "recommended": true,
+        "verification_result": "FIXED",
+        "confidence": 0.93,
+        "status": "auto_recommended",
+        "impact_level": "CRITICAL"
+      },
+      {
+        "fixture": "/evaluation/test-pages/mixed-issues.html",
+        "rule_id": "color-contrast",
+        "selector": "#event-subtitle",
+        "arm": "webaccess_full",
+        "fix_type": "rule",
+        "recommended": true,
+        "verification_result": "FIXED",
+        "confidence": 0.93,
+        "status": "auto_recommended",
+        "impact_level": "HIGH"
+      },
+      {
+        "fixture": "/evaluation/test-pages/mixed-issues.html",
+        "rule_id": "document-title",
+        "selector": "html",
+        "arm": "webaccess_full",
+        "fix_type": "rule",
+        "recommended": true,
+        "verification_result": "FIXED",
+        "confidence": 0.93,
+        "status": "auto_recommended",
+        "impact_level": "MODERATE"
+      },
+      {
+        "fixture": "/evaluation/test-pages/mixed-issues.html",
+        "rule_id": "html-has-lang",
+        "selector": "html",
+        "arm": "webaccess_full",
+        "fix_type": "rule",
+        "recommended": true,
+        "verification_result": "FIXED",
+        "confidence": 0.93,
+        "status": "auto_recommended",
+        "impact_level": "HIGH"
+      },
+      {
+        "fixture": "/evaluation/test-pages/mixed-issues.html",
+        "rule_id": "image-alt",
+        "selector": "#park-banner",
+        "arm": "webaccess_full",
+        "fix_type": "llm",
+        "recommended": false,
+        "verification_result": "MANUAL",
+        "confidence": 0.25,
+        "status": "needs_review",
+        "impact_level": "HIGH"
+      },
+      {
+        "fixture": "/evaluation/test-pages/mixed-issues.html",
+        "rule_id": "label",
+        "selector": "#volunteer-email",
+        "arm": "webaccess_full",
+        "fix_type": "rule",
+        "recommended": true,
+        "verification_result": "FIXED",
+        "confidence": 0.93,
+        "status": "auto_recommended",
+        "impact_level": "CRITICAL"
+      },
+      {
+        "fixture": "/evaluation/test-pages/mixed-issues.html",
+        "rule_id": "target-size",
+        "selector": "#vague-link",
+        "arm": "webaccess_full",
+        "fix_type": "manual",
+        "recommended": false,
+        "verification_result": "MANUAL",
+        "confidence": 0.35,
+        "status": "needs_review",
+        "impact_level": "HIGH"
+      }
+    ]
+  }
+}

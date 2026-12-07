@@ -1,0 +1,1177 @@
+{
+  "generatedAt": "2026-12-07T07:31:10.931Z",
+  "activeThresholds": {
+    "AUTO_RECOMMEND": 0.75,
+    "HUMAN_REVIEW_MIN": 0.5
+  },
+  "sampleSize": 18,
+  "activeConfigMetrics": {
+    "sampleSize": 18,
+    "brierScore": 0.0472,
+    "ece": 0.1778,
+    "autoRecommendCount": 10,
+    "autoRecommendAccuracy": 1,
+    "falseAutoRecommendRate": 0,
+    "humanReviewCount": 8,
+    "humanReviewRate": 0.4444,
+    "buckets": [
+      {
+        "range": "0.00-0.20",
+        "count": 0,
+        "avgConfidence": 0,
+        "empiricalAccuracy": 0
+      },
+      {
+        "range": "0.20-0.40",
+        "count": 8,
+        "avgConfidence": 0.3125,
+        "empiricalAccuracy": 0
+      },
+      {
+        "range": "0.40-0.60",
+        "count": 0,
+        "avgConfidence": 0,
+        "empiricalAccuracy": 0
+      },
+      {
+        "range": "0.60-0.80",
+        "count": 0,
+        "avgConfidence": 0,
+        "empiricalAccuracy": 0
+      },
+      {
+        "range": "0.80-1.00",
+        "count": 10,
+        "avgConfidence": 0.93,
+        "empiricalAccuracy": 1
+      }
+    ]
+  },
+  "thresholdGrid": [
+    {
+      "autoThreshold": 0.65,
+      "reviewThreshold": 0.4,
+      "sampleSize": 18,
+      "brierScore": 0.0472,
+      "ece": 0.1778,
+      "autoRecommendCount": 10,
+      "autoRecommendAccuracy": 1,
+      "falseAutoRecommendRate": 0,
+      "humanReviewCount": 8,
+      "humanReviewRate": 0.4444,
+      "buckets": [
+        {
+          "range": "0.00-0.20",
+          "count": 0,
+          "avgConfidence": 0,
+          "empiricalAccuracy": 0
+        },
+        {
+          "range": "0.20-0.40",
+          "count": 8,
+          "avgConfidence": 0.3125,
+          "empiricalAccuracy": 0
+        },
+        {
+          "range": "0.40-0.60",
+          "count": 0,
+          "avgConfidence": 0,
+          "empiricalAccuracy": 0
+        },
+        {
+          "range": "0.60-0.80",
+          "count": 0,
+          "avgConfidence": 0,
+          "empiricalAccuracy": 0
+        },
+        {
+          "range": "0.80-1.00",
+          "count": 10,
+          "avgConfidence": 0.93,
+          "empiricalAccuracy": 1
+        }
+      ],
+      "isActiveConfig": false
+    },
+    {
+      "autoThreshold": 0.65,
+      "reviewThreshold": 0.45,
+      "sampleSize": 18,
+      "brierScore": 0.0472,
+      "ece": 0.1778,
+      "autoRecommendCount": 10,
+      "autoRecommendAccuracy": 1,
+      "falseAutoRecommendRate": 0,
+      "humanReviewCount": 8,
+      "humanReviewRate": 0.4444,
+      "buckets": [
+        {
+          "range": "0.00-0.20",
+          "count": 0,
+          "avgConfidence": 0,
+          "empiricalAccuracy": 0
+        },
+        {
+          "range": "0.20-0.40",
+          "count": 8,
+          "avgConfidence": 0.3125,
+          "empiricalAccuracy": 0
+        },
+        {
+          "range": "0.40-0.60",
+          "count": 0,
+          "avgConfidence": 0,
+          "empiricalAccuracy": 0
+        },
+        {
+          "range": "0.60-0.80",
+          "count": 0,
+          "avgConfidence": 0,
+          "empiricalAccuracy": 0
+        },
+        {
+          "range": "0.80-1.00",
+          "count": 10,
+          "avgConfidence": 0.93,
+          "empiricalAccuracy": 1
+        }
+      ],
+      "isActiveConfig": false
+    },
+    {
+      "autoThreshold": 0.65,
+      "reviewThreshold": 0.5,
+      "sampleSize": 18,
+      "brierScore": 0.0472,
+      "ece": 0.1778,
+      "autoRecommendCount": 10,
+      "autoRecommendAccuracy": 1,
+      "falseAutoRecommendRate": 0,
+      "humanReviewCount": 8,
+      "humanReviewRate": 0.4444,
+      "buckets": [
+        {
+          "range": "0.00-0.20",
+          "count": 0,
+          "avgConfidence": 0,
+          "empiricalAccuracy": 0
+        },
+        {
+          "range": "0.20-0.40",
+          "count": 8,
+          "avgConfidence": 0.3125,
+          "empiricalAccuracy": 0
+        },
+        {
+          "range": "0.40-0.60",
+          "count": 0,
+          "avgConfidence": 0,
+          "empiricalAccuracy": 0
+        },
+        {
+          "range": "0.60-0.80",
+          "count": 0,
+          "avgConfidence": 0,
+          "empiricalAccuracy": 0
+        },
+        {
+          "range": "0.80-1.00",
+          "count": 10,
+          "avgConfidence": 0.93,
+          "empiricalAccuracy": 1
+        }
+      ],
+      "isActiveConfig": false
+    },
+    {
+      "autoThreshold": 0.65,
+      "reviewThreshold": 0.55,
+      "sampleSize": 18,
+      "brierScore": 0.0472,
+      "ece": 0.1778,
+      "autoRecommendCount": 10,
+      "autoRecommendAccuracy": 1,
+      "falseAutoRecommendRate": 0,
+      "humanReviewCount": 8,
+      "humanReviewRate": 0.4444,
+      "buckets": [
+        {
+          "range": "0.00-0.20",
+          "count": 0,
+          "avgConfidence": 0,
+          "empiricalAccuracy": 0
+        },
+        {
+          "range": "0.20-0.40",
+          "count": 8,
+          "avgConfidence": 0.3125,
+          "empiricalAccuracy": 0
+        },
+        {
+          "range": "0.40-0.60",
+          "count": 0,
+          "avgConfidence": 0,
+          "empiricalAccuracy": 0
+        },
+        {
+          "range": "0.60-0.80",
+          "count": 0,
+          "avgConfidence": 0,
+          "empiricalAccuracy": 0
+        },
+        {
+          "range": "0.80-1.00",
+          "count": 10,
+          "avgConfidence": 0.93,
+          "empiricalAccuracy": 1
+        }
+      ],
+      "isActiveConfig": false
+    },
+    {
+      "autoThreshold": 0.65,
+      "reviewThreshold": 0.6,
+      "sampleSize": 18,
+      "brierScore": 0.0472,
+      "ece": 0.1778,
+      "autoRecommendCount": 10,
+      "autoRecommendAccuracy": 1,
+      "falseAutoRecommendRate": 0,
+      "humanReviewCount": 8,
+      "humanReviewRate": 0.4444,
+      "buckets": [
+        {
+          "range": "0.00-0.20",
+          "count": 0,
+          "avgConfidence": 0,
+          "empiricalAccuracy": 0
+        },
+        {
+          "range": "0.20-0.40",
+          "count": 8,
+          "avgConfidence": 0.3125,
+          "empiricalAccuracy": 0
+        },
+        {
+          "range": "0.40-0.60",
+          "count": 0,
+          "avgConfidence": 0,
+          "empiricalAccuracy": 0
+        },
+        {
+          "range": "0.60-0.80",
+          "count": 0,
+          "avgConfidence": 0,
+          "empiricalAccuracy": 0
+        },
+        {
+          "range": "0.80-1.00",
+          "count": 10,
+          "avgConfidence": 0.93,
+          "empiricalAccuracy": 1
+        }
+      ],
+      "isActiveConfig": false
+    },
+    {
+      "autoThreshold": 0.7,
+      "reviewThreshold": 0.4,
+      "sampleSize": 18,
+      "brierScore": 0.0472,
+      "ece": 0.1778,
+      "autoRecommendCount": 10,
+      "autoRecommendAccuracy": 1,
+      "falseAutoRecommendRate": 0,
+      "humanReviewCount": 8,
+      "humanReviewRate": 0.4444,
+      "buckets": [
+        {
+          "range": "0.00-0.20",
+          "count": 0,
+          "avgConfidence": 0,
+          "empiricalAccuracy": 0
+        },
+        {
+          "range": "0.20-0.40",
+          "count": 8,
+          "avgConfidence": 0.3125,
+          "empiricalAccuracy": 0
+        },
+        {
+          "range": "0.40-0.60",
+          "count": 0,
+          "avgConfidence": 0,
+          "empiricalAccuracy": 0
+        },
+        {
+          "range": "0.60-0.80",
+          "count": 0,
+          "avgConfidence": 0,
+          "empiricalAccuracy": 0
+        },
+        {
+          "range": "0.80-1.00",
+          "count": 10,
+          "avgConfidence": 0.93,
+          "empiricalAccuracy": 1
+        }
+      ],
+      "isActiveConfig": false
+    },
+    {
+      "autoThreshold": 0.7,
+      "reviewThreshold": 0.45,
+      "sampleSize": 18,
+      "brierScore": 0.0472,
+      "ece": 0.1778,
+      "autoRecommendCount": 10,
+      "autoRecommendAccuracy": 1,
+      "falseAutoRecommendRate": 0,
+      "humanReviewCount": 8,
+      "humanReviewRate": 0.4444,
+      "buckets": [
+        {
+          "range": "0.00-0.20",
+          "count": 0,
+          "avgConfidence": 0,
+          "empiricalAccuracy": 0
+        },
+        {
+          "range": "0.20-0.40",
+          "count": 8,
+          "avgConfidence": 0.3125,
+          "empiricalAccuracy": 0
+        },
+        {
+          "range": "0.40-0.60",
+          "count": 0,
+          "avgConfidence": 0,
+          "empiricalAccuracy": 0
+        },
+        {
+          "range": "0.60-0.80",
+          "count": 0,
+          "avgConfidence": 0,
+          "empiricalAccuracy": 0
+        },
+        {
+          "range": "0.80-1.00",
+          "count": 10,
+          "avgConfidence": 0.93,
+          "empiricalAccuracy": 1
+        }
+      ],
+      "isActiveConfig": false
+    },
+    {
+      "autoThreshold": 0.7,
+      "reviewThreshold": 0.5,
+      "sampleSize": 18,
+      "brierScore": 0.0472,
+      "ece": 0.1778,
+      "autoRecommendCount": 10,
+      "autoRecommendAccuracy": 1,
+      "falseAutoRecommendRate": 0,
+      "humanReviewCount": 8,
+      "humanReviewRate": 0.4444,
+      "buckets": [
+        {
+          "range": "0.00-0.20",
+          "count": 0,
+          "avgConfidence": 0,
+          "empiricalAccuracy": 0
+        },
+        {
+          "range": "0.20-0.40",
+          "count": 8,
+          "avgConfidence": 0.3125,
+          "empiricalAccuracy": 0
+        },
+        {
+          "range": "0.40-0.60",
+          "count": 0,
+          "avgConfidence": 0,
+          "empiricalAccuracy": 0
+        },
+        {
+          "range": "0.60-0.80",
+          "count": 0,
+          "avgConfidence": 0,
+          "empiricalAccuracy": 0
+        },
+        {
+          "range": "0.80-1.00",
+          "count": 10,
+          "avgConfidence": 0.93,
+          "empiricalAccuracy": 1
+        }
+      ],
+      "isActiveConfig": false
+    },
+    {
+      "autoThreshold": 0.7,
+      "reviewThreshold": 0.55,
+      "sampleSize": 18,
+      "brierScore": 0.0472,
+      "ece": 0.1778,
+      "autoRecommendCount": 10,
+      "autoRecommendAccuracy": 1,
+      "falseAutoRecommendRate": 0,
+      "humanReviewCount": 8,
+      "humanReviewRate": 0.4444,
+      "buckets": [
+        {
+          "range": "0.00-0.20",
+          "count": 0,
+          "avgConfidence": 0,
+          "empiricalAccuracy": 0
+        },
+        {
+          "range": "0.20-0.40",
+          "count": 8,
+          "avgConfidence": 0.3125,
+          "empiricalAccuracy": 0
+        },
+        {
+          "range": "0.40-0.60",
+          "count": 0,
+          "avgConfidence": 0,
+          "empiricalAccuracy": 0
+        },
+        {
+          "range": "0.60-0.80",
+          "count": 0,
+          "avgConfidence": 0,
+          "empiricalAccuracy": 0
+        },
+        {
+          "range": "0.80-1.00",
+          "count": 10,
+          "avgConfidence": 0.93,
+          "empiricalAccuracy": 1
+        }
+      ],
+      "isActiveConfig": false
+    },
+    {
+      "autoThreshold": 0.7,
+      "reviewThreshold": 0.6,
+      "sampleSize": 18,
+      "brierScore": 0.0472,
+      "ece": 0.1778,
+      "autoRecommendCount": 10,
+      "autoRecommendAccuracy": 1,
+      "falseAutoRecommendRate": 0,
+      "humanReviewCount": 8,
+      "humanReviewRate": 0.4444,
+      "buckets": [
+        {
+          "range": "0.00-0.20",
+          "count": 0,
+          "avgConfidence": 0,
+          "empiricalAccuracy": 0
+        },
+        {
+          "range": "0.20-0.40",
+          "count": 8,
+          "avgConfidence": 0.3125,
+          "empiricalAccuracy": 0
+        },
+        {
+          "range": "0.40-0.60",
+          "count": 0,
+          "avgConfidence": 0,
+          "empiricalAccuracy": 0
+        },
+        {
+          "range": "0.60-0.80",
+          "count": 0,
+          "avgConfidence": 0,
+          "empiricalAccuracy": 0
+        },
+        {
+          "range": "0.80-1.00",
+          "count": 10,
+          "avgConfidence": 0.93,
+          "empiricalAccuracy": 1
+        }
+      ],
+      "isActiveConfig": false
+    },
+    {
+      "autoThreshold": 0.75,
+      "reviewThreshold": 0.4,
+      "sampleSize": 18,
+      "brierScore": 0.0472,
+      "ece": 0.1778,
+      "autoRecommendCount": 10,
+      "autoRecommendAccuracy": 1,
+      "falseAutoRecommendRate": 0,
+      "humanReviewCount": 8,
+      "humanReviewRate": 0.4444,
+      "buckets": [
+        {
+          "range": "0.00-0.20",
+          "count": 0,
+          "avgConfidence": 0,
+          "empiricalAccuracy": 0
+        },
+        {
+          "range": "0.20-0.40",
+          "count": 8,
+          "avgConfidence": 0.3125,
+          "empiricalAccuracy": 0
+        },
+        {
+          "range": "0.40-0.60",
+          "count": 0,
+          "avgConfidence": 0,
+          "empiricalAccuracy": 0
+        },
+        {
+          "range": "0.60-0.80",
+          "count": 0,
+          "avgConfidence": 0,
+          "empiricalAccuracy": 0
+        },
+        {
+          "range": "0.80-1.00",
+          "count": 10,
+          "avgConfidence": 0.93,
+          "empiricalAccuracy": 1
+        }
+      ],
+      "isActiveConfig": false
+    },
+    {
+      "autoThreshold": 0.75,
+      "reviewThreshold": 0.45,
+      "sampleSize": 18,
+      "brierScore": 0.0472,
+      "ece": 0.1778,
+      "autoRecommendCount": 10,
+      "autoRecommendAccuracy": 1,
+      "falseAutoRecommendRate": 0,
+      "humanReviewCount": 8,
+      "humanReviewRate": 0.4444,
+      "buckets": [
+        {
+          "range": "0.00-0.20",
+          "count": 0,
+          "avgConfidence": 0,
+          "empiricalAccuracy": 0
+        },
+        {
+          "range": "0.20-0.40",
+          "count": 8,
+          "avgConfidence": 0.3125,
+          "empiricalAccuracy": 0
+        },
+        {
+          "range": "0.40-0.60",
+          "count": 0,
+          "avgConfidence": 0,
+          "empiricalAccuracy": 0
+        },
+        {
+          "range": "0.60-0.80",
+          "count": 0,
+          "avgConfidence": 0,
+          "empiricalAccuracy": 0
+        },
+        {
+          "range": "0.80-1.00",
+          "count": 10,
+          "avgConfidence": 0.93,
+          "empiricalAccuracy": 1
+        }
+      ],
+      "isActiveConfig": false
+    },
+    {
+      "autoThreshold": 0.75,
+      "reviewThreshold": 0.5,
+      "sampleSize": 18,
+      "brierScore": 0.0472,
+      "ece": 0.1778,
+      "autoRecommendCount": 10,
+      "autoRecommendAccuracy": 1,
+      "falseAutoRecommendRate": 0,
+      "humanReviewCount": 8,
+      "humanReviewRate": 0.4444,
+      "buckets": [
+        {
+          "range": "0.00-0.20",
+          "count": 0,
+          "avgConfidence": 0,
+          "empiricalAccuracy": 0
+        },
+        {
+          "range": "0.20-0.40",
+          "count": 8,
+          "avgConfidence": 0.3125,
+          "empiricalAccuracy": 0
+        },
+        {
+          "range": "0.40-0.60",
+          "count": 0,
+          "avgConfidence": 0,
+          "empiricalAccuracy": 0
+        },
+        {
+          "range": "0.60-0.80",
+          "count": 0,
+          "avgConfidence": 0,
+          "empiricalAccuracy": 0
+        },
+        {
+          "range": "0.80-1.00",
+          "count": 10,
+          "avgConfidence": 0.93,
+          "empiricalAccuracy": 1
+        }
+      ],
+      "isActiveConfig": true
+    },
+    {
+      "autoThreshold": 0.75,
+      "reviewThreshold": 0.55,
+      "sampleSize": 18,
+      "brierScore": 0.0472,
+      "ece": 0.1778,
+      "autoRecommendCount": 10,
+      "autoRecommendAccuracy": 1,
+      "falseAutoRecommendRate": 0,
+      "humanReviewCount": 8,
+      "humanReviewRate": 0.4444,
+      "buckets": [
+        {
+          "range": "0.00-0.20",
+          "count": 0,
+          "avgConfidence": 0,
+          "empiricalAccuracy": 0
+        },
+        {
+          "range": "0.20-0.40",
+          "count": 8,
+          "avgConfidence": 0.3125,
+          "empiricalAccuracy": 0
+        },
+        {
+          "range": "0.40-0.60",
+          "count": 0,
+          "avgConfidence": 0,
+          "empiricalAccuracy": 0
+        },
+        {
+          "range": "0.60-0.80",
+          "count": 0,
+          "avgConfidence": 0,
+          "empiricalAccuracy": 0
+        },
+        {
+          "range": "0.80-1.00",
+          "count": 10,
+          "avgConfidence": 0.93,
+          "empiricalAccuracy": 1
+        }
+      ],
+      "isActiveConfig": false
+    },
+    {
+      "autoThreshold": 0.75,
+      "reviewThreshold": 0.6,
+      "sampleSize": 18,
+      "brierScore": 0.0472,
+      "ece": 0.1778,
+      "autoRecommendCount": 10,
+      "autoRecommendAccuracy": 1,
+      "falseAutoRecommendRate": 0,
+      "humanReviewCount": 8,
+      "humanReviewRate": 0.4444,
+      "buckets": [
+        {
+          "range": "0.00-0.20",
+          "count": 0,
+          "avgConfidence": 0,
+          "empiricalAccuracy": 0
+        },
+        {
+          "range": "0.20-0.40",
+          "count": 8,
+          "avgConfidence": 0.3125,
+          "empiricalAccuracy": 0
+        },
+        {
+          "range": "0.40-0.60",
+          "count": 0,
+          "avgConfidence": 0,
+          "empiricalAccuracy": 0
+        },
+        {
+          "range": "0.60-0.80",
+          "count": 0,
+          "avgConfidence": 0,
+          "empiricalAccuracy": 0
+        },
+        {
+          "range": "0.80-1.00",
+          "count": 10,
+          "avgConfidence": 0.93,
+          "empiricalAccuracy": 1
+        }
+      ],
+      "isActiveConfig": false
+    },
+    {
+      "autoThreshold": 0.8,
+      "reviewThreshold": 0.4,
+      "sampleSize": 18,
+      "brierScore": 0.0472,
+      "ece": 0.1778,
+      "autoRecommendCount": 10,
+      "autoRecommendAccuracy": 1,
+      "falseAutoRecommendRate": 0,
+      "humanReviewCount": 8,
+      "humanReviewRate": 0.4444,
+      "buckets": [
+        {
+          "range": "0.00-0.20",
+          "count": 0,
+          "avgConfidence": 0,
+          "empiricalAccuracy": 0
+        },
+        {
+          "range": "0.20-0.40",
+          "count": 8,
+          "avgConfidence": 0.3125,
+          "empiricalAccuracy": 0
+        },
+        {
+          "range": "0.40-0.60",
+          "count": 0,
+          "avgConfidence": 0,
+          "empiricalAccuracy": 0
+        },
+        {
+          "range": "0.60-0.80",
+          "count": 0,
+          "avgConfidence": 0,
+          "empiricalAccuracy": 0
+        },
+        {
+          "range": "0.80-1.00",
+          "count": 10,
+          "avgConfidence": 0.93,
+          "empiricalAccuracy": 1
+        }
+      ],
+      "isActiveConfig": false
+    },
+    {
+      "autoThreshold": 0.8,
+      "reviewThreshold": 0.45,
+      "sampleSize": 18,
+      "brierScore": 0.0472,
+      "ece": 0.1778,
+      "autoRecommendCount": 10,
+      "autoRecommendAccuracy": 1,
+      "falseAutoRecommendRate": 0,
+      "humanReviewCount": 8,
+      "humanReviewRate": 0.4444,
+      "buckets": [
+        {
+          "range": "0.00-0.20",
+          "count": 0,
+          "avgConfidence": 0,
+          "empiricalAccuracy": 0
+        },
+        {
+          "range": "0.20-0.40",
+          "count": 8,
+          "avgConfidence": 0.3125,
+          "empiricalAccuracy": 0
+        },
+        {
+          "range": "0.40-0.60",
+          "count": 0,
+          "avgConfidence": 0,
+          "empiricalAccuracy": 0
+        },
+        {
+          "range": "0.60-0.80",
+          "count": 0,
+          "avgConfidence": 0,
+          "empiricalAccuracy": 0
+        },
+        {
+          "range": "0.80-1.00",
+          "count": 10,
+          "avgConfidence": 0.93,
+          "empiricalAccuracy": 1
+        }
+      ],
+      "isActiveConfig": false
+    },
+    {
+      "autoThreshold": 0.8,
+      "reviewThreshold": 0.5,
+      "sampleSize": 18,
+      "brierScore": 0.0472,
+      "ece": 0.1778,
+      "autoRecommendCount": 10,
+      "autoRecommendAccuracy": 1,
+      "falseAutoRecommendRate": 0,
+      "humanReviewCount": 8,
+      "humanReviewRate": 0.4444,
+      "buckets": [
+        {
+          "range": "0.00-0.20",
+          "count": 0,
+          "avgConfidence": 0,
+          "empiricalAccuracy": 0
+        },
+        {
+          "range": "0.20-0.40",
+          "count": 8,
+          "avgConfidence": 0.3125,
+          "empiricalAccuracy": 0
+        },
+        {
+          "range": "0.40-0.60",
+          "count": 0,
+          "avgConfidence": 0,
+          "empiricalAccuracy": 0
+        },
+        {
+          "range": "0.60-0.80",
+          "count": 0,
+          "avgConfidence": 0,
+          "empiricalAccuracy": 0
+        },
+        {
+          "range": "0.80-1.00",
+          "count": 10,
+          "avgConfidence": 0.93,
+          "empiricalAccuracy": 1
+        }
+      ],
+      "isActiveConfig": false
+    },
+    {
+      "autoThreshold": 0.8,
+      "reviewThreshold": 0.55,
+      "sampleSize": 18,
+      "brierScore": 0.0472,
+      "ece": 0.1778,
+      "autoRecommendCount": 10,
+      "autoRecommendAccuracy": 1,
+      "falseAutoRecommendRate": 0,
+      "humanReviewCount": 8,
+      "humanReviewRate": 0.4444,
+      "buckets": [
+        {
+          "range": "0.00-0.20",
+          "count": 0,
+          "avgConfidence": 0,
+          "empiricalAccuracy": 0
+        },
+        {
+          "range": "0.20-0.40",
+          "count": 8,
+          "avgConfidence": 0.3125,
+          "empiricalAccuracy": 0
+        },
+        {
+          "range": "0.40-0.60",
+          "count": 0,
+          "avgConfidence": 0,
+          "empiricalAccuracy": 0
+        },
+        {
+          "range": "0.60-0.80",
+          "count": 0,
+          "avgConfidence": 0,
+          "empiricalAccuracy": 0
+        },
+        {
+          "range": "0.80-1.00",
+          "count": 10,
+          "avgConfidence": 0.93,
+          "empiricalAccuracy": 1
+        }
+      ],
+      "isActiveConfig": false
+    },
+    {
+      "autoThreshold": 0.8,
+      "reviewThreshold": 0.6,
+      "sampleSize": 18,
+      "brierScore": 0.0472,
+      "ece": 0.1778,
+      "autoRecommendCount": 10,
+      "autoRecommendAccuracy": 1,
+      "falseAutoRecommendRate": 0,
+      "humanReviewCount": 8,
+      "humanReviewRate": 0.4444,
+      "buckets": [
+        {
+          "range": "0.00-0.20",
+          "count": 0,
+          "avgConfidence": 0,
+          "empiricalAccuracy": 0
+        },
+        {
+          "range": "0.20-0.40",
+          "count": 8,
+          "avgConfidence": 0.3125,
+          "empiricalAccuracy": 0
+        },
+        {
+          "range": "0.40-0.60",
+          "count": 0,
+          "avgConfidence": 0,
+          "empiricalAccuracy": 0
+        },
+        {
+          "range": "0.60-0.80",
+          "count": 0,
+          "avgConfidence": 0,
+          "empiricalAccuracy": 0
+        },
+        {
+          "range": "0.80-1.00",
+          "count": 10,
+          "avgConfidence": 0.93,
+          "empiricalAccuracy": 1
+        }
+      ],
+      "isActiveConfig": false
+    },
+    {
+      "autoThreshold": 0.85,
+      "reviewThreshold": 0.4,
+      "sampleSize": 18,
+      "brierScore": 0.0472,
+      "ece": 0.1778,
+      "autoRecommendCount": 10,
+      "autoRecommendAccuracy": 1,
+      "falseAutoRecommendRate": 0,
+      "humanReviewCount": 8,
+      "humanReviewRate": 0.4444,
+      "buckets": [
+        {
+          "range": "0.00-0.20",
+          "count": 0,
+          "avgConfidence": 0,
+          "empiricalAccuracy": 0
+        },
+        {
+          "range": "0.20-0.40",
+          "count": 8,
+          "avgConfidence": 0.3125,
+          "empiricalAccuracy": 0
+        },
+        {
+          "range": "0.40-0.60",
+          "count": 0,
+          "avgConfidence": 0,
+          "empiricalAccuracy": 0
+        },
+        {
+          "range": "0.60-0.80",
+          "count": 0,
+          "avgConfidence": 0,
+          "empiricalAccuracy": 0
+        },
+        {
+          "range": "0.80-1.00",
+          "count": 10,
+          "avgConfidence": 0.93,
+          "empiricalAccuracy": 1
+        }
+      ],
+      "isActiveConfig": false
+    },
+    {
+      "autoThreshold": 0.85,
+      "reviewThreshold": 0.45,
+      "sampleSize": 18,
+      "brierScore": 0.0472,
+      "ece": 0.1778,
+      "autoRecommendCount": 10,
+      "autoRecommendAccuracy": 1,
+      "falseAutoRecommendRate": 0,
+      "humanReviewCount": 8,
+      "humanReviewRate": 0.4444,
+      "buckets": [
+        {
+          "range": "0.00-0.20",
+          "count": 0,
+          "avgConfidence": 0,
+          "empiricalAccuracy": 0
+        },
+        {
+          "range": "0.20-0.40",
+          "count": 8,
+          "avgConfidence": 0.3125,
+          "empiricalAccuracy": 0
+        },
+        {
+          "range": "0.40-0.60",
+          "count": 0,
+          "avgConfidence": 0,
+          "empiricalAccuracy": 0
+        },
+        {
+          "range": "0.60-0.80",
+          "count": 0,
+          "avgConfidence": 0,
+          "empiricalAccuracy": 0
+        },
+        {
+          "range": "0.80-1.00",
+          "count": 10,
+          "avgConfidence": 0.93,
+          "empiricalAccuracy": 1
+        }
+      ],
+      "isActiveConfig": false
+    },
+    {
+      "autoThreshold": 0.85,
+      "reviewThreshold": 0.5,
+      "sampleSize": 18,
+      "brierScore": 0.0472,
+      "ece": 0.1778,
+      "autoRecommendCount": 10,
+      "autoRecommendAccuracy": 1,
+      "falseAutoRecommendRate": 0,
+      "humanReviewCount": 8,
+      "humanReviewRate": 0.4444,
+      "buckets": [
+        {
+          "range": "0.00-0.20",
+          "count": 0,
+          "avgConfidence": 0,
+          "empiricalAccuracy": 0
+        },
+        {
+          "range": "0.20-0.40",
+          "count": 8,
+          "avgConfidence": 0.3125,
+          "empiricalAccuracy": 0
+        },
+        {
+          "range": "0.40-0.60",
+          "count": 0,
+          "avgConfidence": 0,
+          "empiricalAccuracy": 0
+        },
+        {
+          "range": "0.60-0.80",
+          "count": 0,
+          "avgConfidence": 0,
+          "empiricalAccuracy": 0
+        },
+        {
+          "range": "0.80-1.00",
+          "count": 10,
+          "avgConfidence": 0.93,
+          "empiricalAccuracy": 1
+        }
+      ],
+      "isActiveConfig": false
+    },
+    {
+      "autoThreshold": 0.85,
+      "reviewThreshold": 0.55,
+      "sampleSize": 18,
+      "brierScore": 0.0472,
+      "ece": 0.1778,
+      "autoRecommendCount": 10,
+      "autoRecommendAccuracy": 1,
+      "falseAutoRecommendRate": 0,
+      "humanReviewCount": 8,
+      "humanReviewRate": 0.4444,
+      "buckets": [
+        {
+          "range": "0.00-0.20",
+          "count": 0,
+          "avgConfidence": 0,
+          "empiricalAccuracy": 0
+        },
+        {
+          "range": "0.20-0.40",
+          "count": 8,
+          "avgConfidence": 0.3125,
+          "empiricalAccuracy": 0
+        },
+        {
+          "range": "0.40-0.60",
+          "count": 0,
+          "avgConfidence": 0,
+          "empiricalAccuracy": 0
+        },
+        {
+          "range": "0.60-0.80",
+          "count": 0,
+          "avgConfidence": 0,
+          "empiricalAccuracy": 0
+        },
+        {
+          "range": "0.80-1.00",
+          "count": 10,
+          "avgConfidence": 0.93,
+          "empiricalAccuracy": 1
+        }
+      ],
+      "isActiveConfig": false
+    },
+    {
+      "autoThreshold": 0.85,
+      "reviewThreshold": 0.6,
+      "sampleSize": 18,
+      "brierScore": 0.0472,
+      "ece": 0.1778,
+      "autoRecommendCount": 10,
+      "autoRecommendAccuracy": 1,
+      "falseAutoRecommendRate": 0,
+      "humanReviewCount": 8,
+      "humanReviewRate": 0.4444,
+      "buckets": [
+        {
+          "range": "0.00-0.20",
+          "count": 0,
+          "avgConfidence": 0,
+          "empiricalAccuracy": 0
+        },
+        {
+          "range": "0.20-0.40",
+          "count": 8,
+          "avgConfidence": 0.3125,
+          "empiricalAccuracy": 0
+        },
+        {
+          "range": "0.40-0.60",
+          "count": 0,
+          "avgConfidence": 0,
+          "empiricalAccuracy": 0
+        },
+        {
+          "range": "0.60-0.80",
+          "count": 0,
+          "avgConfidence": 0,
+          "empiricalAccuracy": 0
+        },
+        {
+          "range": "0.80-1.00",
+          "count": 10,
+          "avgConfidence": 0.93,
+          "empiricalAccuracy": 1
+        }
+      ],
+      "isActiveConfig": false
+    }
+  ]
+}

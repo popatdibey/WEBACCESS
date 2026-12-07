@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>WebAccess Test Page — Unlabelled Controls</title>
+  </head>
+  <body style="font-family: sans-serif; background: #ffffff; color: #0f172a; padding: 32px;">
+    <main>
+      <h1>Checkout Payment</h1>
+      <form id="checkout-form">
+        <!-- Planted violation 1: label (WCAG 3.3.2) -->
+        <input id="card-number" name="card_number" type="text" style="display: block; margin-bottom: 12px; min-height: 44px;" />
+        <!-- Planted violation 2: label (WCAG 3.3.2) -->
+        <input id="billing-zip" name="billing_zip" type="text" style="display: block; margin-bottom: 12px; min-height: 44px;" />
+        <!-- Planted violation 3: button-name (WCAG 4.1.2) -->
+        <button id="pay-submit-btn" type="submit" style="min-height: 44px; min-width: 44px;"><span class="icon-submit"></span></button>
+      </form>
+    </main>
+  </body>
+</html>
