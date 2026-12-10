@@ -1,14 +1,14 @@
 import { AlertOctagon, AlertTriangle, Info, ShieldAlert } from 'lucide-react';
 
 const SEVERITY_META = {
-  critical: { label: 'Critical', color: '#fca5a5', Icon: AlertOctagon },
-  CRITICAL: { label: 'Critical', color: '#fca5a5', Icon: AlertOctagon },
-  serious: { label: 'Serious', color: '#fdba74', Icon: ShieldAlert },
-  HIGH: { label: 'High impact', color: '#fdba74', Icon: ShieldAlert },
-  moderate: { label: 'Moderate', color: '#fde047', Icon: AlertTriangle },
-  MODERATE: { label: 'Moderate', color: '#fde047', Icon: AlertTriangle },
-  minor: { label: 'Minor', color: '#cbd5e1', Icon: Info },
-  LOW: { label: 'Low impact', color: '#cbd5e1', Icon: Info },
+  critical: { label: 'Critical', color: '#b91c1c', Icon: AlertOctagon },
+  CRITICAL: { label: 'Critical', color: '#b91c1c', Icon: AlertOctagon },
+  serious: { label: 'Serious', color: '#c2410c', Icon: ShieldAlert },
+  HIGH: { label: 'High impact', color: '#c2410c', Icon: ShieldAlert },
+  moderate: { label: 'Moderate', color: '#a16207', Icon: AlertTriangle },
+  MODERATE: { label: 'Moderate', color: '#a16207', Icon: AlertTriangle },
+  minor: { label: 'Minor', color: '#475569', Icon: Info },
+  LOW: { label: 'Low impact', color: '#475569', Icon: Info },
 };
 
 export function SeverityBadge({ severity = 'moderate' }) {

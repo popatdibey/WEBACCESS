@@ -76,8 +76,8 @@ export function Dashboard() {
                 Started {formatDateTime(scan.started_at)}
               </p>
               <div style={{ display: 'flex', gap: 12, flexWrap: 'wrap', marginTop: 12 }}>
-                <Link to="/explorer" className="wa-btn-secondary">
-                  Open 3D explorer
+                <Link to="/" className="wa-btn-secondary">
+                  Inspect WCAG rules
                 </Link>
                 <Link to="/reviews" className="wa-btn-secondary">
                   Review queue ({reviewCount})

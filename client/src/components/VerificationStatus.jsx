@@ -3,22 +3,22 @@ import { CheckCircle2, Clock, AlertTriangle, XCircle } from 'lucide-react';
 const STATUS_CONFIG = {
   FIXED: {
     label: 'FIXED · Recommended',
-    color: '#4ade80',
+    color: '#15803d',
     Icon: CheckCircle2,
   },
   NOT_FIXED: {
     label: 'NOT FIXED · Not recommended',
-    color: '#fbbf24',
+    color: '#b45309',
     Icon: AlertTriangle,
   },
   REGRESSION: {
     label: 'REGRESSION · Blocked',
-    color: '#fca5a5',
+    color: '#b91c1c',
     Icon: XCircle,
   },
   PENDING: {
     label: 'PENDING · Needs verification',
-    color: '#cbd5e1',
+    color: '#475569',
     Icon: Clock,
   },
 };

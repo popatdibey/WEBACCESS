@@ -132,7 +132,7 @@ export function ReviewActions({ item, onDecisionComplete }) {
           className="wa-btn-secondary"
           disabled={submitting}
           onClick={() => handleAction('reject')}
-          style={{ color: '#fca5a5' }}
+          style={{ color: 'var(--wa-danger)' }}
         >
           <X size={16} aria-hidden="true" />
           <span>Reject</span>

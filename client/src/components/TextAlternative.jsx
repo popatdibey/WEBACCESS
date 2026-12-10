@@ -7,10 +7,10 @@ export function TextAlternative({ nodes = [], selectedNodeId = null, onSelectNod
     <section
       aria-label="Accessible table view of WCAG 2.2 criteria"
       style={{
-        borderRadius: 12,
-        background: 'rgba(9, 10, 26, 0.92)',
-        border: '1px solid var(--wa-border)',
-        padding: 20,
+        padding: 24,
+        borderRadius: 16,
+        background: 'rgba(255, 255, 255, 0.36)',
+        border: '1px solid rgba(15, 23, 42, 0.14)',
       }}
     >
       <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: 12, flexWrap: 'wrap', gap: 8 }}>
@@ -18,7 +18,7 @@ export function TextAlternative({ nodes = [], selectedNodeId = null, onSelectNod
           WCAG 2.2 Criteria Index ({criteriaNodes.length})
         </h2>
         <span style={{ fontSize: '0.875rem', color: 'var(--wa-text-secondary)' }}>
-          Full keyboard-accessible equivalent of the 3D WCAG graph
+          Full keyboard-accessible equivalent of the 3D WCAG background
         </span>
       </div>
 
@@ -50,7 +50,7 @@ export function TextAlternative({ nodes = [], selectedNodeId = null, onSelectNod
                     key={node.id}
                     style={
                       isSelected
-                        ? { background: 'rgba(45, 212, 191, 0.12)' }
+                        ? { background: 'rgba(29, 78, 216, 0.08)' }
                         : undefined
                     }
                   >

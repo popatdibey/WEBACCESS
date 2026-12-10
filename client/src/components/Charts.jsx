@@ -10,10 +10,10 @@ import {
 } from 'recharts';
 
 const VERIFICATION_COLORS = {
-  FIXED: '#22c55e',
-  NOT_FIXED: '#f59e0b',
-  REGRESSION: '#f87171',
-  PENDING: '#94a3b8',
+  FIXED: '#15803d',
+  NOT_FIXED: '#d97706',
+  REGRESSION: '#b91c1c',
+  PENDING: '#64748b',
 };
 
 export function Charts({ violations = [] }) {
@@ -52,18 +52,18 @@ export function Charts({ violations = [] }) {
             <div style={{ width: '100%', height: 240 }} aria-hidden="true">
               <ResponsiveContainer width="100%" height="100%">
                 <BarChart data={wcagData} accessibilityLayer={false} margin={{ top: 8, right: 12, left: -12, bottom: 4 }}>
-                  <CartesianGrid strokeDasharray="3 3" stroke="rgba(148, 163, 184, 0.16)" />
-                  <XAxis dataKey="criterion" stroke="#cbd5e1" fontSize={12} />
-                  <YAxis allowDecimals={false} stroke="#cbd5e1" fontSize={12} />
+                  <CartesianGrid strokeDasharray="3 3" stroke="rgba(15, 23, 42, 0.1)" />
+                  <XAxis dataKey="criterion" stroke="#334155" fontSize={12} />
+                  <YAxis allowDecimals={false} stroke="#334155" fontSize={12} />
                   <Tooltip
                     contentStyle={{
-                      background: '#0f1026',
-                      border: '1px solid rgba(148, 163, 184, 0.3)',
+                      background: '#ffffff',
+                      border: '1px solid rgba(15, 23, 42, 0.14)',
                       borderRadius: 8,
-                      color: '#f8fafc',
+                      color: '#0f172a',
                     }}
                   />
-                  <Bar dataKey="count" name="Violations" fill="#2dd4bf" radius={[6, 6, 0, 0]} />
+                  <Bar dataKey="count" name="Violations" fill="#1d4ed8" radius={[6, 6, 0, 0]} />
                 </BarChart>
               </ResponsiveContainer>
             </div>
@@ -101,15 +101,15 @@ export function Charts({ violations = [] }) {
             <div style={{ width: '100%', height: 240 }} aria-hidden="true">
               <ResponsiveContainer width="100%" height="100%">
                 <BarChart data={verificationData} accessibilityLayer={false} margin={{ top: 8, right: 12, left: -12, bottom: 4 }}>
-                  <CartesianGrid strokeDasharray="3 3" stroke="rgba(148, 163, 184, 0.16)" />
-                  <XAxis dataKey="name" stroke="#cbd5e1" fontSize={12} />
-                  <YAxis allowDecimals={false} stroke="#cbd5e1" fontSize={12} />
+                  <CartesianGrid strokeDasharray="3 3" stroke="rgba(15, 23, 42, 0.1)" />
+                  <XAxis dataKey="name" stroke="#334155" fontSize={12} />
+                  <YAxis allowDecimals={false} stroke="#334155" fontSize={12} />
                   <Tooltip
                     contentStyle={{
-                      background: '#0f1026',
-                      border: '1px solid rgba(148, 163, 184, 0.3)',
+                      background: '#ffffff',
+                      border: '1px solid rgba(15, 23, 42, 0.14)',
                       borderRadius: 8,
-                      color: '#f8fafc',
+                      color: '#0f172a',
                     }}
                   />
                   <Bar dataKey="count" name="Fixes" radius={[6, 6, 0, 0]}>

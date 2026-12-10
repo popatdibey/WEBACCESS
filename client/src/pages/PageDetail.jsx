@@ -43,8 +43,8 @@ export function PageDetail() {
       <section className="wa-glass-panel" style={{ padding: 32 }}>
         <h1 style={{ marginTop: 0 }}>Page Inspection</h1>
         <p role="alert" style={{ color: 'var(--wa-danger)' }}>{error || 'Page not found.'}</p>
-        <Link to="/dashboard" className="wa-btn-secondary">
-          Back to dashboard
+        <Link to="/" className="wa-btn-secondary">
+          Back to overview
         </Link>
       </section>
     );
@@ -66,8 +66,8 @@ export function PageDetail() {
               {data.page.page_url}
             </p>
           </div>
-          <Link to={`/dashboard/${data.page.scan_id}`} className="wa-btn-secondary">
-            Back to scan dashboard
+          <Link to={`/scan/${data.page.scan_id}?results=1`} className="wa-btn-secondary">
+            Back to scan results
           </Link>
         </div>
 

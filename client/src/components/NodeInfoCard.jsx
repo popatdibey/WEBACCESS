@@ -10,12 +10,12 @@ export function NodeInfoCard({ node, scanId, onClose }) {
     <aside
       aria-label={`Selected WCAG node ${node.id}`}
       style={{
-        padding: 20,
+        padding: 18,
         borderRadius: 12,
-        background: 'rgba(9, 10, 26, 0.94)',
-        border: '1px solid var(--wa-border-strong)',
+        background: 'rgba(255, 255, 255, 0.34)',
+        border: '1px solid rgba(15, 23, 42, 0.16)',
         display: 'grid',
-        gap: 10,
+        gap: 8,
       }}
     >
       <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-start', gap: 12 }}>
@@ -23,7 +23,7 @@ export function NodeInfoCard({ node, scanId, onClose }) {
           <div style={{ fontSize: '0.8125rem', color: 'var(--wa-accent)', fontWeight: 600 }}>
             {node.principle === 'root' ? 'WCAG 2.2 Specification' : `${node.principle} · Level ${node.level}`}
           </div>
-          <h2 style={{ margin: '4px 0 0', fontSize: '1.125rem' }}>
+          <h2 style={{ margin: '4px 0 0', fontSize: '1.0625rem' }}>
             {node.id} · {node.title}
           </h2>
         </div>
@@ -34,18 +34,18 @@ export function NodeInfoCard({ node, scanId, onClose }) {
             onClick={onClose}
             aria-label="Close node details"
             className="wa-btn-secondary"
-            style={{ minHeight: 38, minWidth: 38, padding: '6px 10px' }}
+            style={{ minHeight: 36, minWidth: 36, padding: '4px 8px' }}
           >
             <X size={16} aria-hidden="true" />
           </button>
         )}
       </div>
 
-      <p style={{ margin: 0, fontSize: '0.9375rem', color: 'var(--wa-text-secondary)' }}>
+      <p style={{ margin: 0, fontSize: '0.875rem', color: 'var(--wa-text-secondary)' }}>
         {node.impact}
       </p>
 
-      <div style={{ display: 'flex', flexWrap: 'wrap', gap: 12, alignItems: 'center', fontSize: '0.875rem' }}>
+      <div style={{ display: 'flex', flexWrap: 'wrap', gap: 10, alignItems: 'center', fontSize: '0.8125rem' }}>
         <span>
           Active scan violations:{' '}
           <strong
@@ -67,13 +67,13 @@ export function NodeInfoCard({ node, scanId, onClose }) {
       </div>
 
       {scanId && (
-        <div style={{ marginTop: 4 }}>
+        <div style={{ marginTop: 2 }}>
           <Link
-            to={`/dashboard/${scanId}`}
+            to={`/scan/${scanId}?results=1`}
             className="wa-btn-secondary"
-            style={{ minHeight: 40, padding: '6px 14px', fontSize: '0.875rem' }}
+            style={{ minHeight: 38, padding: '6px 14px', fontSize: '0.8125rem' }}
           >
-            Inspect violations in dashboard
+            Show scan results
           </Link>
         </div>
       )}

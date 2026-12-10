@@ -3,7 +3,7 @@ export const POUR_CLUSTERS = [
     id: 'perceivable',
     number: '1',
     name: 'Perceivable',
-    color: '#38bdf8',
+    color: '#0284c7',
     anchor: [-4.4, 2.2, 0.6],
     description:
       'Information and user interface components must be presentable to users in ways they can perceive.',
@@ -12,7 +12,7 @@ export const POUR_CLUSTERS = [
     id: 'operable',
     number: '2',
     name: 'Operable',
-    color: '#2dd4bf',
+    color: '#4f46e5',
     anchor: [4.4, 2.2, 0.6],
     description:
       'User interface components and navigation must be operable by keyboard, switch devices, and voice.',
@@ -21,7 +21,7 @@ export const POUR_CLUSTERS = [
     id: 'understandable',
     number: '3',
     name: 'Understandable',
-    color: '#a78bfa',
+    color: '#0d9488',
     anchor: [-4.4, -2.2, -0.6],
     description:
       'Information and the operation of the user interface must be predictable and clear.',
@@ -30,7 +30,7 @@ export const POUR_CLUSTERS = [
     id: 'robust',
     number: '4',
     name: 'Robust',
-    color: '#f472b6',
+    color: '#e05d44',
     anchor: [4.4, -2.2, -0.6],
     description:
       'Content must be robust enough to be interpreted reliably by assistive technologies.',

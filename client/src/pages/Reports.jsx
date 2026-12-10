@@ -69,8 +69,8 @@ export function Reports() {
                   <td className="tabular-nums">{formatDateTime(scan.started_at)}</td>
                   <td>
                     <div style={{ display: 'flex', gap: 10, flexWrap: 'wrap' }}>
-                      <Link to={`/dashboard/${scan.id}`} className="wa-btn-secondary" style={{ minHeight: 38, padding: '6px 12px', fontSize: '0.8125rem' }}>
-                        Dashboard
+                      <Link to={`/scan/${scan.id}?results=1`} className="wa-btn-secondary" style={{ minHeight: 38, padding: '6px 12px', fontSize: '0.8125rem' }}>
+                        Show results
                       </Link>
                       <a
                         href={`/api/reports/${scan.id}/pdf`}

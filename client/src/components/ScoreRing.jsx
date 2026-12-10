@@ -36,7 +36,7 @@ export function ScoreRing({ score = 0, size = 128, label = 'Accessibility score'
           cy={size / 2}
           r={radius}
           fill="none"
-          stroke="rgba(148, 163, 184, 0.2)"
+          stroke="rgba(15, 23, 42, 0.14)"
           strokeWidth={strokeWidth}
         />
         <circle

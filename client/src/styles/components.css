@@ -2,15 +2,15 @@
   position: sticky;
   top: 0;
   z-index: 40;
-  background: rgba(8, 7, 22, 0.88);
-  backdrop-filter: blur(14px);
-  border-bottom: 1px solid var(--wa-border);
+  background: rgba(220, 236, 252, 0.72);
+  backdrop-filter: blur(12px);
+  border-bottom: 1px solid rgba(15, 23, 42, 0.1);
 }
 
 .wa-header-inner {
-  max-width: 1240px;
+  max-width: 1320px;
   margin: 0 auto;
-  padding: 14px 24px;
+  padding: 12px 24px;
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -19,12 +19,15 @@
 
 .wa-brand {
   font-family: var(--wa-font-display);
-  font-size: 1.25rem;
+  font-size: 1.1875rem;
   font-weight: 700;
   color: var(--wa-text-primary);
   text-decoration: none;
   white-space: nowrap;
   flex-shrink: 0;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
 }
 
 .wa-nav {
@@ -57,6 +60,46 @@
   border-bottom-color: var(--wa-accent);
 }
 
+.wa-menu-drawer {
+  position: absolute;
+  top: calc(100% + 10px);
+  right: 0;
+  width: 240px;
+  padding: 10px;
+  border-radius: var(--wa-radius-md);
+  background: #ffffff;
+  border: 1px solid var(--wa-border);
+  box-shadow: var(--wa-shadow-studio);
+  display: grid;
+  gap: 4px;
+  z-index: 60;
+}
+
+.wa-menu-drawer-link {
+  display: flex;
+  align-items: center;
+  min-height: 44px;
+  padding: 8px 14px;
+  border-radius: var(--wa-radius-sm);
+  color: var(--wa-text-primary);
+  text-decoration: none;
+  font-family: var(--wa-font-display);
+  font-size: 0.9375rem;
+  font-weight: 500;
+  transition: background 150ms ease, color 150ms ease;
+}
+
+.wa-menu-drawer-link:hover {
+  background: var(--wa-accent-soft);
+  color: var(--wa-accent);
+}
+
+.wa-menu-drawer-link[aria-current='page'] {
+  background: var(--wa-accent-soft);
+  color: var(--wa-accent);
+  font-weight: 600;
+}
+
 .wa-btn-primary {
   display: inline-flex;
   align-items: center;
@@ -79,7 +122,38 @@
 }
 
 .wa-btn-primary:hover {
-  background: #5eead4;
+  background: var(--wa-accent-strong);
+}
+
+.wa-btn-primary:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+.wa-btn-studio {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 46px;
+  padding: 10px 20px;
+  border-radius: var(--wa-radius-sm);
+  background: rgba(255, 255, 255, 0.38);
+  color: var(--wa-text-primary);
+  font-family: var(--wa-font-display);
+  font-weight: 600;
+  font-size: 0.9375rem;
+  border: 1px solid rgba(15, 23, 42, 0.22);
+  cursor: pointer;
+  white-space: nowrap;
+  flex-shrink: 0;
+  text-decoration: none;
+  transition: background 160ms ease, transform 160ms ease, border-color 160ms ease;
+}
+
+.wa-btn-studio:hover {
+  background: rgba(255, 255, 255, 0.62);
+  border-color: var(--wa-accent);
 }
 
 .wa-btn-secondary {
@@ -90,12 +164,12 @@
   min-height: 44px;
   padding: 10px 18px;
   border-radius: var(--wa-radius-sm);
-  background: rgba(30, 41, 59, 0.72);
+  background: rgba(255, 255, 255, 0.42);
   color: var(--wa-text-primary);
   font-family: var(--wa-font-display);
   font-weight: 500;
   font-size: 0.9375rem;
-  border: 1px solid var(--wa-border);
+  border: 1px solid rgba(15, 23, 42, 0.2);
   cursor: pointer;
   white-space: nowrap;
   flex-shrink: 0;
@@ -104,8 +178,13 @@
 }
 
 .wa-btn-secondary:hover {
-  border-color: var(--wa-border-strong);
-  background: rgba(30, 41, 59, 0.95);
+  border-color: var(--wa-accent);
+  background: rgba(255, 255, 255, 0.68);
+}
+
+.wa-btn-secondary:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
 }
 
 .wa-input {
@@ -113,8 +192,8 @@
   min-height: 48px;
   padding: 12px 16px;
   border-radius: var(--wa-radius-sm);
-  border: 1px solid var(--wa-border);
-  background: rgba(9, 10, 26, 0.9);
+  border: 1px solid rgba(15, 23, 42, 0.22);
+  background: rgba(255, 255, 255, 0.72);
   color: var(--wa-text-primary);
   font-size: 1rem;
   font-family: var(--wa-font-body);
@@ -125,13 +204,13 @@
 }
 
 .wa-footer {
-  border-top: 1px solid var(--wa-border);
-  background: rgba(7, 6, 21, 0.9);
-  padding: 20px 24px;
+  border-top: 1px solid rgba(15, 23, 42, 0.12);
+  background: transparent;
+  padding: 18px 24px;
 }
 
 .wa-footer-inner {
-  max-width: 1240px;
+  max-width: 1320px;
   margin: 0 auto;
   display: flex;
   flex-wrap: wrap;

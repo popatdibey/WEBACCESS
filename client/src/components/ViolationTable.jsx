@@ -83,7 +83,7 @@ export function ViolationTable({ violations = [], onFixUpdated }) {
 
       <div className="wa-toolbar" style={{ marginBottom: 16 }}>
         <div style={{ position: 'relative', flex: '1 1 280px', maxWidth: 420 }}>
-          <label htmlFor="violation-search-input" className="wa-skip-link">
+          <label htmlFor="violation-search-input" className="wa-sr-only">
             Search violations
           </label>
           <Search
@@ -217,7 +217,7 @@ export function ViolationTable({ violations = [], onFixUpdated }) {
                     </tr>
                     {isOpen && v.fix && (
                       <tr>
-                        <td colSpan={7} style={{ background: 'rgba(15, 16, 38, 0.55)', padding: '8px 18px 20px' }}>
+                        <td colSpan={7} style={{ background: 'var(--wa-surface-muted)', padding: '12px 18px 20px' }}>
                           <div style={{ fontSize: '0.875rem', color: 'var(--wa-text-secondary)', marginBottom: 6 }}>
                             Affected users: <strong style={{ color: 'var(--wa-text-primary)' }}>{v.affected_users}</strong>
                             {' · '}

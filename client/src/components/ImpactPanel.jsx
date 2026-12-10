@@ -22,15 +22,15 @@ export function ImpactPanel({ impactSummary, violations = [] }) {
         </h2>
         <div style={{ display: 'flex', gap: 14, flexWrap: 'wrap', fontSize: '0.875rem', color: 'var(--wa-text-secondary)' }}>
           <span>
-            Critical: <strong className="tabular-nums" style={{ color: '#fca5a5' }}>{derived.byImpactLevel.CRITICAL || 0}</strong>
+            Critical: <strong className="tabular-nums" style={{ color: '#b91c1c' }}>{derived.byImpactLevel.CRITICAL || 0}</strong>
           </span>
           <span aria-hidden="true">·</span>
           <span>
-            High: <strong className="tabular-nums" style={{ color: '#fdba74' }}>{derived.byImpactLevel.HIGH || 0}</strong>
+            High: <strong className="tabular-nums" style={{ color: '#c2410c' }}>{derived.byImpactLevel.HIGH || 0}</strong>
           </span>
           <span aria-hidden="true">·</span>
           <span>
-            Moderate: <strong className="tabular-nums" style={{ color: '#fde047' }}>{derived.byImpactLevel.MODERATE || 0}</strong>
+            Moderate: <strong className="tabular-nums" style={{ color: '#a16207' }}>{derived.byImpactLevel.MODERATE || 0}</strong>
           </span>
           <span aria-hidden="true">·</span>
           <span>

@@ -79,7 +79,7 @@ export function FixCard({ fix: initialFix, canReverify = true, onUpdated }) {
             padding: 14,
             borderRadius: 8,
             border: '1px solid var(--wa-border)',
-            background: 'rgba(9, 10, 26, 0.72)',
+            background: 'var(--wa-surface-muted)',
             fontSize: '0.875rem',
             color: 'var(--wa-text-primary)',
           }}

@@ -1,7 +1,7 @@
 import { useMemo } from 'react';
 import * as THREE from 'three';
 
-export function Link3D({ nodes = [], links = [], selectedNodeId = null }) {
+export function Link3D({ nodes = [], links = [], activeNodeId = null }) {
   const { staticGeo, activeGeo } = useMemo(() => {
     const byId = new Map(nodes.map((n) => [n.id, n]));
     const staticPts = [];
@@ -12,9 +12,9 @@ export function Link3D({ nodes = [], links = [], selectedNodeId = null }) {
       const b = byId.get(link.to);
       if (!a || !b) continue;
 
-      const touchesSelected =
-        selectedNodeId && (link.from === selectedNodeId || link.to === selectedNodeId);
-      const bucket = touchesSelected ? activePts : staticPts;
+      const touchesActive =
+        activeNodeId && (link.from === activeNodeId || link.to === activeNodeId);
+      const bucket = touchesActive ? activePts : staticPts;
       bucket.push(...a.position, ...b.position);
     }
 
@@ -25,16 +25,16 @@ export function Link3D({ nodes = [], links = [], selectedNodeId = null }) {
     aGeo.setAttribute('position', new THREE.Float32BufferAttribute(activePts, 3));
 
     return { staticGeo: sGeo, activeGeo: aGeo };
-  }, [nodes, links, selectedNodeId]);
+  }, [nodes, links, activeNodeId]);
 
   return (
     <group>
       <lineSegments geometry={staticGeo}>
-        <lineBasicMaterial color="#475569" transparent opacity={0.34} />
+        <lineBasicMaterial color="#1e3a5f" transparent opacity={0.22} />
       </lineSegments>
-      {selectedNodeId && (
+      {activeNodeId && (
         <lineSegments geometry={activeGeo}>
-          <lineBasicMaterial color="#5eead4" transparent opacity={0.92} />
+          <lineBasicMaterial color="#1d4ed8" transparent opacity={0.88} />
         </lineSegments>
       )}
     </group>

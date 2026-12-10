@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react';
-import { BrowserRouter, Route, Routes } from 'react-router-dom';
+import { BrowserRouter, Navigate, Route, Routes } from 'react-router-dom';
 import { onAuthStateChanged } from 'firebase/auth';
 import { auth, signInWithGoogle, signOutUser } from '../../src/lib/firebase.ts';
 import { ErrorBoundary } from './components/ErrorBoundary.jsx';
@@ -10,10 +10,11 @@ import { useReducedMotion } from './hooks/useReducedMotion.js';
 import { Home } from './pages/Home.jsx';
 import { ScanProgress } from './pages/ScanProgress.jsx';
 import { Dashboard } from './pages/Dashboard.jsx';
-import { WcagExplorer } from './pages/WcagExplorer.jsx';
 import { PageDetail } from './pages/PageDetail.jsx';
 import { ReviewQueue } from './pages/ReviewQueue.jsx';
 import { Reports } from './pages/Reports.jsx';
+import { AboutUs } from './pages/AboutUs.jsx';
+import { ContactUs } from './pages/ContactUs.jsx';
 import { NotFound } from './pages/NotFound.jsx';
 
 export default function App() {
@@ -66,10 +67,12 @@ export default function App() {
               <Route path="/scan/:id" element={<ScanProgress />} />
               <Route path="/dashboard" element={<Dashboard />} />
               <Route path="/dashboard/:id" element={<Dashboard />} />
-              <Route path="/explorer" element={<WcagExplorer reducedMotion={reducedMotion} />} />
+              <Route path="/explorer" element={<Navigate to="/" replace />} />
               <Route path="/pages/:pageId" element={<PageDetail />} />
               <Route path="/reviews" element={<ReviewQueue />} />
               <Route path="/reports" element={<Reports />} />
+              <Route path="/about" element={<AboutUs />} />
+              <Route path="/contact" element={<ContactUs />} />
               <Route path="*" element={<NotFound />} />
             </Routes>
           </main>
